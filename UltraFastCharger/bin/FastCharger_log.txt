@@ -1,0 +1,39 @@
+2025-12-08 10:50:57.453 [Info] "FastCharger" "1.2.2"
+2025-12-08 10:50:57.465 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Italic-VariableFont_wght.ttf" : ("Montserrat")
+2025-12-08 10:50:57.466 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-VariableFont_wght.ttf" : ("Montserrat")
+2025-12-08 10:50:57.466 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-BlackItalic.ttf" : ("Montserrat")
+2025-12-08 10:50:57.466 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-ExtraBoldItalic.ttf" : ("Montserrat")
+2025-12-08 10:50:57.467 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-BoldItalic.ttf" : ("Montserrat")
+2025-12-08 10:50:57.467 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-SemiBoldItalic.ttf" : ("Montserrat")
+2025-12-08 10:50:57.467 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-MediumItalic.ttf" : ("Montserrat")
+2025-12-08 10:50:57.467 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Italic.ttf" : ("Montserrat")
+2025-12-08 10:50:57.468 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-LightItalic.ttf" : ("Montserrat")
+2025-12-08 10:50:57.468 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-ExtraLightItalic.ttf" : ("Montserrat")
+2025-12-08 10:50:57.468 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-ThinItalic.ttf" : ("Montserrat")
+2025-12-08 10:50:57.468 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Black.ttf" : ("Montserrat")
+2025-12-08 10:50:57.469 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-ExtraBold.ttf" : ("Montserrat")
+2025-12-08 10:50:57.469 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Bold.ttf" : ("Montserrat")
+2025-12-08 10:50:57.469 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-SemiBold.ttf" : ("Montserrat")
+2025-12-08 10:50:57.469 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Medium.ttf" : ("Montserrat")
+2025-12-08 10:50:57.470 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Regular.ttf" : ("Montserrat")
+2025-12-08 10:50:57.470 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Light.ttf" : ("Montserrat")
+2025-12-08 10:50:57.470 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-ExtraLight.ttf" : ("Montserrat")
+2025-12-08 10:50:57.470 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Thin.ttf" : ("Montserrat")
+2025-12-08 10:50:57.471 [Info] Current working directory: "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/bin"
+2025-12-08 10:50:57.471 [Info] ls : (".", "..", "config.ini", "ev2", "FastCharger_log.txt", "fonts", "GunA.jpeg", "GunB.jpeg", "plugins")
+2025-12-08 10:50:57.471 [Info] ls plugins/ : (".", "..", "libMqttPlugin.so")
+2025-12-08 10:50:57.471 [Debug] void SettingsManager::readDisplayModeConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/bin/config.ini"
+2025-12-08 10:50:57.471 [Debug] void SettingsManager::readServerConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/bin/config.ini"
+2025-12-08 10:50:57.471 [Debug] void SettingsManager::readUserCredentialConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/bin/config.ini"
+2025-12-08 10:50:57.471 [Debug] Set Password : "91b4d142823f7d20c5f08df69122de43f35f057a988d9619f6d3138485c9a203" 
+
+2025-12-08 10:50:57.471 [Debug] void SettingsManager::readModulePowerConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/bin/config.ini"
+2025-12-08 10:50:57.471 [Debug] void SettingsManager::readDisplayModeConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/bin/config.ini"
+2025-12-08 10:50:57.471 [Debug] void SettingsManager::readServerConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/bin/config.ini"
+2025-12-08 10:50:57.471 [Debug] void SettingsManager::readUserCredentialConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/bin/config.ini"
+2025-12-08 10:50:57.471 [Debug] Set Password : "91b4d142823f7d20c5f08df69122de43f35f057a988d9619f6d3138485c9a203" 
+
+2025-12-08 10:50:57.471 [Debug] void SettingsManager::readModulePowerConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/bin/config.ini"
+2025-12-08 10:50:57.471 [Debug] void DeviceCommunicator::loadPlugins() "libMqttPlugin.so"
+2025-12-08 10:50:57.471 [Warning] Loading plugin failed. void DeviceCommunicator::loadPlugins() "Failed to extract plugin meta data from '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/bin/plugins/libMqttPlugin.so'"
+2025-12-08 10:50:57.472 [Fatal] Loading plugin failed. Terminating!!!

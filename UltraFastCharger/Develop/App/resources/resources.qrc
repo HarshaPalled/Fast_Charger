@@ -1,0 +1,43 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/main.qml</file>
+        <file>qml/Themes/qmldir</file>
+        <file>qml/Themes/DefaultTheme.qml</file>
+        <file>qml/Themes/StyleSheet_night.qml</file>
+        <file>qml/Themes/StyleSheet_day.qml</file>
+        <file>qml/MainWindow.qml</file>
+        <file>qml/Components/Gun.qml</file>
+        <file>qml/ContentArea.qml</file>
+        <file>qml/Components/qmldir</file>
+        <file>qml/Components/Header.qml</file>
+        <file>qml/ChargerGunContent.qml</file>
+        <file>qml/ScanInstruction.qml</file>
+        <file>qml/ChargingInfo.qml</file>
+        <file>qml/Components/ChargingData.qml</file>
+        <file>qml/Components/ChargingStatus.qml</file>
+        <file>qml/Components/CustomProgressBar.qml</file>
+        <file>qml/Components/Divider.qml</file>
+        <file>qml/Components/GaugeProgressBar.qml</file>
+        <file>qml/Components/GaugeValue.qml</file>
+        <file>qml/Components/GunName.qml</file>
+        <file>qml/Components/HorizontalDivider.qml</file>
+        <file>qml/Components/InputField.qml</file>
+        <file>qml/Components/ModuleInput.qml</file>
+        <file>qml/Components/ScreenName.qml</file>
+        <file>qml/Components/TouchButton.qml</file>
+        <file>qml/Components/InputPassword.qml</file>
+        <file>qml/Components/NumberKeyboard.qml</file>
+        <file>qml/Components/PasswardInputField.qml</file>
+        <file>qml/Components/ErrorMessage.qml</file>
+        <file>qml/Components/CustomKeyboard.qml</file>
+        <file>qml/ModuleSwitchScreen.qml</file>
+        <file>qml/InputModuleScreen.qml</file>
+        <file>qml/Components/WattSwitchButtons.qml</file>
+        <file>qml/ManualChargingScreen.qml</file>
+        <file>qml/Components/ManualPowerInput.qml</file>
+        <file>qml/PasswordScreen.qml</file>
+        <file>qml/Components/PopupScreen.qml</file>
+        <file>qml/ErrorPopupScreen.qml</file>
+        <file>qml/Components/Summary.qml</file>
+    </qresource>
+</RCC>

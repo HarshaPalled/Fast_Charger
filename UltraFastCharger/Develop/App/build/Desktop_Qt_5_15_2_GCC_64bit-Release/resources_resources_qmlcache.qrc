@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<RCC>
+    <qresource prefix="/">
+        <file alias="qml/main.qml">../../resources/qml/main.qml</file>
+        <file alias="qml/Themes/qmldir">../../resources/qml/Themes/qmldir</file>
+        <file alias="qml/Themes/DefaultTheme.qml">../../resources/qml/Themes/DefaultTheme.qml</file>
+        <file alias="qml/Themes/StyleSheet_night.qml">../../resources/qml/Themes/StyleSheet_night.qml</file>
+        <file alias="qml/Themes/StyleSheet_day.qml">../../resources/qml/Themes/StyleSheet_day.qml</file>
+        <file alias="qml/MainWindow.qml">../../resources/qml/MainWindow.qml</file>
+        <file alias="qml/Components/Gun.qml">../../resources/qml/Components/Gun.qml</file>
+        <file alias="qml/ContentArea.qml">../../resources/qml/ContentArea.qml</file>
+        <file alias="qml/Components/qmldir">../../resources/qml/Components/qmldir</file>
+        <file alias="qml/Components/Header.qml">../../resources/qml/Components/Header.qml</file>
+        <file alias="qml/ChargerGunContent.qml">../../resources/qml/ChargerGunContent.qml</file>
+        <file alias="qml/ScanInstruction.qml">../../resources/qml/ScanInstruction.qml</file>
+        <file alias="qml/ChargingInfo.qml">../../resources/qml/ChargingInfo.qml</file>
+        <file alias="qml/Components/ChargingData.qml">../../resources/qml/Components/ChargingData.qml</file>
+        <file alias="qml/Components/ChargingStatus.qml">../../resources/qml/Components/ChargingStatus.qml</file>
+        <file alias="qml/Components/CustomProgressBar.qml">../../resources/qml/Components/CustomProgressBar.qml</file>
+        <file alias="qml/Components/Divider.qml">../../resources/qml/Components/Divider.qml</file>
+        <file alias="qml/Components/GaugeProgressBar.qml">../../resources/qml/Components/GaugeProgressBar.qml</file>
+        <file alias="qml/Components/GaugeValue.qml">../../resources/qml/Components/GaugeValue.qml</file>
+        <file alias="qml/Components/GunName.qml">../../resources/qml/Components/GunName.qml</file>
+        <file alias="qml/Components/HorizontalDivider.qml">../../resources/qml/Components/HorizontalDivider.qml</file>
+        <file alias="qml/Components/InputField.qml">../../resources/qml/Components/InputField.qml</file>
+        <file alias="qml/Components/ModuleInput.qml">../../resources/qml/Components/ModuleInput.qml</file>
+        <file alias="qml/Components/ScreenName.qml">../../resources/qml/Components/ScreenName.qml</file>
+        <file alias="qml/Components/TouchButton.qml">../../resources/qml/Components/TouchButton.qml</file>
+        <file alias="qml/Components/InputPassword.qml">../../resources/qml/Components/InputPassword.qml</file>
+        <file alias="qml/Components/NumberKeyboard.qml">../../resources/qml/Components/NumberKeyboard.qml</file>
+        <file alias="qml/Components/PasswardInputField.qml">../../resources/qml/Components/PasswardInputField.qml</file>
+        <file alias="qml/Components/ErrorMessage.qml">../../resources/qml/Components/ErrorMessage.qml</file>
+        <file alias="qml/Components/CustomKeyboard.qml">../../resources/qml/Components/CustomKeyboard.qml</file>
+        <file alias="qml/ModuleSwitchScreen.qml">../../resources/qml/ModuleSwitchScreen.qml</file>
+        <file alias="qml/InputModuleScreen.qml">../../resources/qml/InputModuleScreen.qml</file>
+        <file alias="qml/Components/WattSwitchButtons.qml">../../resources/qml/Components/WattSwitchButtons.qml</file>
+        <file alias="qml/ManualChargingScreen.qml">../../resources/qml/ManualChargingScreen.qml</file>
+        <file alias="qml/Components/ManualPowerInput.qml">../../resources/qml/Components/ManualPowerInput.qml</file>
+        <file alias="qml/PasswordScreen.qml">../../resources/qml/PasswordScreen.qml</file>
+        <file alias="qml/Components/PopupScreen.qml">../../resources/qml/Components/PopupScreen.qml</file>
+        <file alias="qml/ErrorPopupScreen.qml">../../resources/qml/ErrorPopupScreen.qml</file>
+        <file alias="qml/Components/Summary.qml">../../resources/qml/Components/Summary.qml</file>
+    </qresource>
+</RCC>

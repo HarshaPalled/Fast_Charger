@@ -1,0 +1,11 @@
+/***************************************************************************/
+/*! \file       %FILENAME%
+ * \brief       %CLASS% class implementation
+ *
+ * \copyright   (c)  %YEAR% PthinkS Pvt Ltd
+ * \copyright   All rights reserved.
+ *
+ * \remark    Web: https://www.pthinks.com
+ * \remark    Email: info@pthinks.com
+ ***************************************************************************/
+ 

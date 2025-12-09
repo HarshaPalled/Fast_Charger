@@ -1,0 +1,52 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>images/DarkConnectedCloud.svg</file>
+        <file>images/DarkDeleteKey.svg</file>
+        <file>images/DarkDisconnectedCloud.svg</file>
+        <file>images/DarkGun.svg</file>
+        <file>images/DarkGunLower.svg</file>
+        <file>images/DarkGunUpper.svg</file>
+        <file>images/DarkInnerCircle.svg</file>
+        <file>images/DarkLogo.svg</file>
+        <file>images/DarkOuterDial.svg</file>
+        <file>images/DarkPowerLogo.svg</file>
+        <file>images/DarkScanQrGun.svg</file>
+        <file>images/DarkClickedSettings.svg</file>
+        <file>images/DarkSpaceKey.svg</file>
+        <file>images/DarkStartButton.svg</file>
+        <file>images/DarkStopButton.svg</file>
+        <file>images/LightConnectedCloud.svg</file>
+        <file>images/LightDeleteKey.svg</file>
+        <file>images/LightDisconnectedCloud.svg</file>
+        <file>images/LightGunLower.svg</file>
+        <file>images/LightGunUpper.svg</file>
+        <file>images/LightInnerCircle.svg</file>
+        <file>images/LightLogo.svg</file>
+        <file>images/LightOuterDial.svg</file>
+        <file>images/LightPowerLogo.svg</file>
+        <file>images/LightScanQrGun.svg</file>
+        <file>images/LightClickedSettings.svg</file>
+        <file>images/LightSpaceKey.svg</file>
+        <file>images/LightStartButton.svg</file>
+        <file>images/LightStopButton.svg</file>
+        <file>images/NumKeyboardDelete.svg</file>
+        <file>images/DarkCloseButton.svg</file>
+        <file>images/LightCloseButton.svg</file>
+        <file>images/DarkChangePassword.svg</file>
+        <file>images/LightChangePassword.svg</file>
+        <file>images/DarkManualMode.svg</file>
+        <file>images/LightManualMode.svg</file>
+        <file>images/DarkUpdateModule.svg</file>
+        <file>images/LightUpdateModule.svg</file>
+        <file>images/DarkSettings.svg</file>
+        <file>images/LightSettings.svg</file>
+        <file>images/DarkErrorSymbol.svg</file>
+        <file>images/LightErrorSymbol.svg</file>
+        <file>images/DarkDisabledSettings.svg</file>
+        <file>images/LightDisabledSettings.svg</file>
+        <file>images/JioBPPulseBattery.png</file>
+        <file>images/TP Logo Light-1.png</file>
+        <file>images/TP Logo Dark-2.png</file>
+    </qresource>
+    <qresource prefix="/"/>
+</RCC>

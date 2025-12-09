@@ -1,0 +1,529 @@
+The target system is: Linux -  - aarch64
+The host system is: Linux - 6.8.0-65-generic - x86_64
+Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+Compiler: /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-gcc -mcpu=cortex-a53;-march=armv8-a+crc+crypto;-mbranch-protection=standard;-fstack-protector-strong;-O2;-D_FORTIFY_SOURCE=2;-Wformat;-Wformat-security;-Werror=format-security;--sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux
+Build flags: ;-O2;-pipe;-g;-feliminate-unused-debug-types;
+Id flags:  
+
+The output was:
+0
+
+
+Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+
+The C compiler identification is GNU, found in "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/3.22.3/CompilerIdC/a.out"
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+Compiler: /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-g++ -mcpu=cortex-a53;-march=armv8-a+crc+crypto;-mbranch-protection=standard;-fstack-protector-strong;-O2;-D_FORTIFY_SOURCE=2;-Wformat;-Wformat-security;-Werror=format-security;--sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux
+Build flags: ;-O2;-pipe;-g;-feliminate-unused-debug-types;
+Id flags:  
+
+The output was:
+0
+
+
+Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+
+The CXX compiler identification is GNU, found in "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/3.22.3/CompilerIdCXX/a.out"
+
+Detecting C compiler ABI info compiled with the following output:
+Change Dir: /home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_90f5a/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_90f5a.dir/build.make CMakeFiles/cmTC_90f5a.dir/build
+gmake[1]: Entering directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.o
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-gcc   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux   -O2 -pipe -g -feliminate-unused-debug-types     -v -o CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.o -c /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/share/cmake-3.22/Modules/CMakeCCompilerABI.c
+Using built-in specs.
+COLLECT_GCC=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-gcc
+Target: aarch64-phytec-linux
+Configured with: ../../../../../../work-shared/gcc-11.4.0-r0/gcc-11.4.0/configure --build=x86_64-linux --host=x86_64-phytecsdk-linux --target=aarch64-phytec-linux --prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --exec_prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --bindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --sbindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --libexecdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux --datadir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share --sysconfdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/etc --sharedstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/com --localstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/var --libdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux --includedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --oldincludedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --infodir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/info --mandir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/man --disable-silent-rules --disable-dependency-tracking --with-libtool-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-gnu-ld --enable-shared --enable-languages=c,c++ --enable-threads=posix --enable-multilib --enable-default-pie --enable-c99 --enable-long-long --enable-symvers=gnu --enable-libstdcxx-pch --program-prefix=aarch64-phytec-linux- --without-local-prefix --disable-install-libiberty --disable-libssp --enable-libitm --enable-lto --disable-bootstrap --with-system-zlib --with-linker-hash-style=gnu --enable-linker-build-id --with-ppl=no --with-cloog=no --enable-checking=release --enable-cheaders=c_global --without-isl --with-gxx-include-dir=/not/exist/usr/include/c++/11.4.0 --with-build-time-tools=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot-native/usr/aarch64-phytec-linux/bin --with-sysroot=/not/exist --with-build-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-plugin-ld=ld --enable-poison-system-directories --disable-static --enable-nls --with-glibc-version=2.28 --enable-initfini-array --enable-__cxa_atexit
+Thread model: posix
+Supported LTO compression algorithms: zlib zstd
+gcc version 11.4.0 (GCC) 
+COLLECT_GCC_OPTIONS='-mcpu=cortex-a53' '-march=armv8-a+crc+crypto' '-mbranch-protection=standard' '-fstack-protector-strong' '-O2' '-D' '_FORTIFY_SOURCE=2' '-Wformat=1' '-Wformat-security' '-Werror=format-security' '-O2' '-pipe' '-g' '-feliminate-unused-debug-types' '-v' '-o' 'CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_90f5a.dir/'
+ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/cc1 -quiet -v -isysroot /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux -D _FORTIFY_SOURCE=2 /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/share/cmake-3.22/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_90f5a.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -mlittle-endian -mabi=lp64 -g -O2 -O2 -Wformat=1 -Wformat-security -Werror=format-security -version -fstack-protector-strong -feliminate-unused-debug-types -o - |
+ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/as -v --gdwarf-5 -EL -march=armv8-a+crc+crypto -march=armv8-a+crc -mabi=lp64 -o CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.o
+GNU assembler version 2.38 (aarch64-phytec-linux) using BFD version (GNU Binutils) 2.38.20220708
+GNU C17 (GCC) version 11.4.0 (aarch64-phytec-linux)
+	compiled by GNU C version 11.4.0, GMP version 6.2.1, MPFR version 4.1.1, MPC version 1.2.1, isl version none
+GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+ignoring nonexistent directory "/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/include"
+ignoring nonexistent directory "/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/local/include"
+ignoring nonexistent directory "/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/../../../../../aarch64-phytec-linux/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include
+ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include-fixed
+ /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/
+End of search list.
+GNU C17 (GCC) version 11.4.0 (aarch64-phytec-linux)
+	compiled by GNU C version 11.4.0, GMP version 6.2.1, MPFR version 4.1.1, MPC version 1.2.1, isl version none
+GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+Compiler executable checksum: 8cdf145f8088454c0274cab8a7d347de
+COMPILER_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/
+LIBRARY_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/
+COLLECT_GCC_OPTIONS='-mcpu=cortex-a53' '-march=armv8-a+crc+crypto' '-mbranch-protection=standard' '-fstack-protector-strong' '-O2' '-D' '_FORTIFY_SOURCE=2' '-Wformat=1' '-Wformat-security' '-Werror=format-security' '-O2' '-pipe' '-g' '-feliminate-unused-debug-types' '-v' '-o' 'CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.'
+Linking C executable cmTC_90f5a
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_90f5a.dir/link.txt --verbose=1
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-gcc   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux  -O2 -pipe -g -feliminate-unused-debug-types   -Wl,-O1 -Wl,--hash-style=gnu -Wl,--as-needed  -Wl,-z,relro,-z,now -v CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.o -o cmTC_90f5a 
+Using built-in specs.
+COLLECT_GCC=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-gcc
+COLLECT_LTO_WRAPPER=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/lto-wrapper
+Target: aarch64-phytec-linux
+Configured with: ../../../../../../work-shared/gcc-11.4.0-r0/gcc-11.4.0/configure --build=x86_64-linux --host=x86_64-phytecsdk-linux --target=aarch64-phytec-linux --prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --exec_prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --bindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --sbindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --libexecdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux --datadir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share --sysconfdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/etc --sharedstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/com --localstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/var --libdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux --includedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --oldincludedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --infodir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/info --mandir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/man --disable-silent-rules --disable-dependency-tracking --with-libtool-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-gnu-ld --enable-shared --enable-languages=c,c++ --enable-threads=posix --enable-multilib --enable-default-pie --enable-c99 --enable-long-long --enable-symvers=gnu --enable-libstdcxx-pch --program-prefix=aarch64-phytec-linux- --without-local-prefix --disable-install-libiberty --disable-libssp --enable-libitm --enable-lto --disable-bootstrap --with-system-zlib --with-linker-hash-style=gnu --enable-linker-build-id --with-ppl=no --with-cloog=no --enable-checking=release --enable-cheaders=c_global --without-isl --with-gxx-include-dir=/not/exist/usr/include/c++/11.4.0 --with-build-time-tools=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot-native/usr/aarch64-phytec-linux/bin --with-sysroot=/not/exist --with-build-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-plugin-ld=ld --enable-poison-system-directories --disable-static --enable-nls --with-glibc-version=2.28 --enable-initfini-array --enable-__cxa_atexit
+Thread model: posix
+Supported LTO compression algorithms: zlib zstd
+gcc version 11.4.0 (GCC) 
+COMPILER_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/
+LIBRARY_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/
+COLLECT_GCC_OPTIONS='-mcpu=cortex-a53' '-march=armv8-a+crc+crypto' '-mbranch-protection=standard' '-fstack-protector-strong' '-O2' '-D' '_FORTIFY_SOURCE=2' '-Wformat=1' '-Wformat-security' '-Werror=format-security' '-O2' '-pipe' '-g' '-feliminate-unused-debug-types' '-v' '-o' 'cmTC_90f5a' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_90f5a.'
+ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/collect2 -plugin /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/liblto_plugin.so -plugin-opt=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccunCHrp.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --build-id --eh-frame-hdr --hash-style=gnu -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -pie -o cmTC_90f5a /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/Scrt1.o /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crti.o /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtbeginS.o -L/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0 -L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib -L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0 -L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib -O1 --hash-style=gnu --as-needed -z relro -z now CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtendS.o /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crtn.o
+COLLECT_GCC_OPTIONS='-mcpu=cortex-a53' '-march=armv8-a+crc+crypto' '-mbranch-protection=standard' '-fstack-protector-strong' '-O2' '-D' '_FORTIFY_SOURCE=2' '-Wformat=1' '-Wformat-security' '-Werror=format-security' '-O2' '-pipe' '-g' '-feliminate-unused-debug-types' '-v' '-o' 'cmTC_90f5a' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_90f5a.'
+gmake[1]: Leaving directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp'
+
+
+
+Parsed C implicit include dir info from above output: rv=done
+  found start of include info
+  found start of implicit include info
+    add: [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include]
+    add: [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include-fixed]
+    add: [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/]
+  end of search list found
+  collapse include dir [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include] ==> [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include]
+  collapse include dir [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include-fixed] ==> [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include-fixed]
+  collapse include dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/] ==> [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include]
+  implicit include dirs: [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include;/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include-fixed;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include]
+
+
+Parsed C implicit link information from above output:
+  link line regex: [^( *|.*[/\])(aarch64-phytec-linux-ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\]+-)?ld|collect2)[^/\]*( |$)]
+  ignore line: [Change Dir: /home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp]
+  ignore line: []
+  ignore line: [Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_90f5a/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_90f5a.dir/build.make CMakeFiles/cmTC_90f5a.dir/build]
+  ignore line: [gmake[1]: Entering directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp']
+  ignore line: [Building C object CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.o]
+  ignore line: [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-gcc   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux   -O2 -pipe -g -feliminate-unused-debug-types     -v -o CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.o -c /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/share/cmake-3.22/Modules/CMakeCCompilerABI.c]
+  ignore line: [Using built-in specs.]
+  ignore line: [COLLECT_GCC=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-gcc]
+  ignore line: [Target: aarch64-phytec-linux]
+  ignore line: [Configured with: ../../../../../../work-shared/gcc-11.4.0-r0/gcc-11.4.0/configure --build=x86_64-linux --host=x86_64-phytecsdk-linux --target=aarch64-phytec-linux --prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --exec_prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --bindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --sbindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --libexecdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux --datadir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share --sysconfdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/etc --sharedstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/com --localstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/var --libdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux --includedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --oldincludedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --infodir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/info --mandir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/man --disable-silent-rules --disable-dependency-tracking --with-libtool-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-gnu-ld --enable-shared --enable-languages=c,c++ --enable-threads=posix --enable-multilib --enable-default-pie --enable-c99 --enable-long-long --enable-symvers=gnu --enable-libstdcxx-pch --program-prefix=aarch64-phytec-linux- --without-local-prefix --disable-install-libiberty --disable-libssp --enable-libitm --enable-lto --disable-bootstrap --with-system-zlib --with-linker-hash-style=gnu --enable-linker-build-id --with-ppl=no --with-cloog=no --enable-checking=release --enable-cheaders=c_global --without-isl --with-gxx-include-dir=/not/exist/usr/include/c++/11.4.0 --with-build-time-tools=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot-native/usr/aarch64-phytec-linux/bin --with-sysroot=/not/exist --with-build-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-plugin-ld=ld --enable-poison-system-directories --disable-static --enable-nls --with-glibc-version=2.28 --enable-initfini-array --enable-__cxa_atexit]
+  ignore line: [Thread model: posix]
+  ignore line: [Supported LTO compression algorithms: zlib zstd]
+  ignore line: [gcc version 11.4.0 (GCC) ]
+  ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-a53' '-march=armv8-a+crc+crypto' '-mbranch-protection=standard' '-fstack-protector-strong' '-O2' '-D' '_FORTIFY_SOURCE=2' '-Wformat=1' '-Wformat-security' '-Werror=format-security' '-O2' '-pipe' '-g' '-feliminate-unused-debug-types' '-v' '-o' 'CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_90f5a.dir/']
+  ignore line: [ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/cc1 -quiet -v -isysroot /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux -D _FORTIFY_SOURCE=2 /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/share/cmake-3.22/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_90f5a.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -mlittle-endian -mabi=lp64 -g -O2 -O2 -Wformat=1 -Wformat-security -Werror=format-security -version -fstack-protector-strong -feliminate-unused-debug-types -o - |]
+  ignore line: [ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/as -v --gdwarf-5 -EL -march=armv8-a+crc+crypto -march=armv8-a+crc -mabi=lp64 -o CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.o]
+  ignore line: [GNU assembler version 2.38 (aarch64-phytec-linux) using BFD version (GNU Binutils) 2.38.20220708]
+  ignore line: [GNU C17 (GCC) version 11.4.0 (aarch64-phytec-linux)]
+  ignore line: [	compiled by GNU C version 11.4.0  GMP version 6.2.1  MPFR version 4.1.1  MPC version 1.2.1  isl version none]
+  ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+  ignore line: [ignoring nonexistent directory "/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/include"]
+  ignore line: [ignoring nonexistent directory "/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/local/include"]
+  ignore line: [ignoring nonexistent directory "/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/../../../../../aarch64-phytec-linux/include"]
+  ignore line: [#include "..." search starts here:]
+  ignore line: [#include <...> search starts here:]
+  ignore line: [ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include]
+  ignore line: [ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include-fixed]
+  ignore line: [ /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/]
+  ignore line: [End of search list.]
+  ignore line: [GNU C17 (GCC) version 11.4.0 (aarch64-phytec-linux)]
+  ignore line: [	compiled by GNU C version 11.4.0  GMP version 6.2.1  MPFR version 4.1.1  MPC version 1.2.1  isl version none]
+  ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+  ignore line: [Compiler executable checksum: 8cdf145f8088454c0274cab8a7d347de]
+  ignore line: [COMPILER_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/]
+  ignore line: [LIBRARY_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/]
+  ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-a53' '-march=armv8-a+crc+crypto' '-mbranch-protection=standard' '-fstack-protector-strong' '-O2' '-D' '_FORTIFY_SOURCE=2' '-Wformat=1' '-Wformat-security' '-Werror=format-security' '-O2' '-pipe' '-g' '-feliminate-unused-debug-types' '-v' '-o' 'CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.']
+  ignore line: [Linking C executable cmTC_90f5a]
+  ignore line: [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_90f5a.dir/link.txt --verbose=1]
+  ignore line: [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-gcc   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux  -O2 -pipe -g -feliminate-unused-debug-types   -Wl -O1 -Wl --hash-style=gnu -Wl --as-needed  -Wl -z relro -z now -v CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.o -o cmTC_90f5a ]
+  ignore line: [Using built-in specs.]
+  ignore line: [COLLECT_GCC=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-gcc]
+  ignore line: [COLLECT_LTO_WRAPPER=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/lto-wrapper]
+  ignore line: [Target: aarch64-phytec-linux]
+  ignore line: [Configured with: ../../../../../../work-shared/gcc-11.4.0-r0/gcc-11.4.0/configure --build=x86_64-linux --host=x86_64-phytecsdk-linux --target=aarch64-phytec-linux --prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --exec_prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --bindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --sbindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --libexecdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux --datadir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share --sysconfdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/etc --sharedstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/com --localstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/var --libdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux --includedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --oldincludedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --infodir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/info --mandir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/man --disable-silent-rules --disable-dependency-tracking --with-libtool-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-gnu-ld --enable-shared --enable-languages=c,c++ --enable-threads=posix --enable-multilib --enable-default-pie --enable-c99 --enable-long-long --enable-symvers=gnu --enable-libstdcxx-pch --program-prefix=aarch64-phytec-linux- --without-local-prefix --disable-install-libiberty --disable-libssp --enable-libitm --enable-lto --disable-bootstrap --with-system-zlib --with-linker-hash-style=gnu --enable-linker-build-id --with-ppl=no --with-cloog=no --enable-checking=release --enable-cheaders=c_global --without-isl --with-gxx-include-dir=/not/exist/usr/include/c++/11.4.0 --with-build-time-tools=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot-native/usr/aarch64-phytec-linux/bin --with-sysroot=/not/exist --with-build-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-plugin-ld=ld --enable-poison-system-directories --disable-static --enable-nls --with-glibc-version=2.28 --enable-initfini-array --enable-__cxa_atexit]
+  ignore line: [Thread model: posix]
+  ignore line: [Supported LTO compression algorithms: zlib zstd]
+  ignore line: [gcc version 11.4.0 (GCC) ]
+  ignore line: [COMPILER_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/]
+  ignore line: [LIBRARY_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/]
+  ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-a53' '-march=armv8-a+crc+crypto' '-mbranch-protection=standard' '-fstack-protector-strong' '-O2' '-D' '_FORTIFY_SOURCE=2' '-Wformat=1' '-Wformat-security' '-Werror=format-security' '-O2' '-pipe' '-g' '-feliminate-unused-debug-types' '-v' '-o' 'cmTC_90f5a' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_90f5a.']
+  link line: [ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/collect2 -plugin /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/liblto_plugin.so -plugin-opt=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccunCHrp.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --build-id --eh-frame-hdr --hash-style=gnu -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -pie -o cmTC_90f5a /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/Scrt1.o /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crti.o /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtbeginS.o -L/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0 -L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib -L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0 -L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib -O1 --hash-style=gnu --as-needed -z relro -z now CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtendS.o /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crtn.o]
+    arg [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/collect2] ==> ignore
+    arg [-plugin] ==> ignore
+    arg [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/liblto_plugin.so] ==> ignore
+    arg [-plugin-opt=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/lto-wrapper] ==> ignore
+    arg [-plugin-opt=-fresolution=/tmp/ccunCHrp.res] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+    arg [-plugin-opt=-pass-through=-lc] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+    arg [--sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux] ==> ignore
+    arg [--build-id] ==> ignore
+    arg [--eh-frame-hdr] ==> ignore
+    arg [--hash-style=gnu] ==> ignore
+    arg [-dynamic-linker] ==> ignore
+    arg [/lib/ld-linux-aarch64.so.1] ==> ignore
+    arg [-X] ==> ignore
+    arg [-EL] ==> ignore
+    arg [-maarch64linux] ==> ignore
+    arg [-pie] ==> ignore
+    arg [-o] ==> ignore
+    arg [cmTC_90f5a] ==> ignore
+    arg [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/Scrt1.o] ==> obj [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/Scrt1.o]
+    arg [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crti.o] ==> obj [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crti.o]
+    arg [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtbeginS.o] ==> obj [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtbeginS.o]
+    arg [-L/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0] ==> dir [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0]
+    arg [-L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib] ==> dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib]
+    arg [-L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0] ==> dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0]
+    arg [-L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib] ==> dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib]
+    arg [-O1] ==> ignore
+    arg [--hash-style=gnu] ==> ignore
+    arg [--as-needed] ==> ignore
+    arg [-zrelro] ==> ignore
+    arg [-znow] ==> ignore
+    arg [CMakeFiles/cmTC_90f5a.dir/CMakeCCompilerABI.c.o] ==> ignore
+    arg [-lgcc] ==> lib [gcc]
+    arg [--push-state] ==> ignore
+    arg [--as-needed] ==> ignore
+    arg [-lgcc_s] ==> lib [gcc_s]
+    arg [--pop-state] ==> ignore
+    arg [-lc] ==> lib [c]
+    arg [-lgcc] ==> lib [gcc]
+    arg [--push-state] ==> ignore
+    arg [--as-needed] ==> ignore
+    arg [-lgcc_s] ==> lib [gcc_s]
+    arg [--pop-state] ==> ignore
+    arg [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtendS.o] ==> obj [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtendS.o]
+    arg [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crtn.o] ==> obj [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crtn.o]
+  collapse library dir [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0] ==> [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0]
+  collapse library dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib] ==> [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib]
+  collapse library dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0] ==> [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0]
+  collapse library dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib] ==> [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib]
+  implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+  implicit objs: [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/Scrt1.o;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crti.o;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtbeginS.o;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtendS.o;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crtn.o]
+  implicit dirs: [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib]
+  implicit fwks: []
+
+
+Detecting CXX compiler ABI info compiled with the following output:
+Change Dir: /home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_818ca/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_818ca.dir/build.make CMakeFiles/cmTC_818ca.dir/build
+gmake[1]: Entering directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.o
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-g++   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux   -O2 -pipe -g -feliminate-unused-debug-types     -v -o CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.o -c /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp
+Using built-in specs.
+COLLECT_GCC=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-g++
+Target: aarch64-phytec-linux
+Configured with: ../../../../../../work-shared/gcc-11.4.0-r0/gcc-11.4.0/configure --build=x86_64-linux --host=x86_64-phytecsdk-linux --target=aarch64-phytec-linux --prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --exec_prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --bindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --sbindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --libexecdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux --datadir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share --sysconfdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/etc --sharedstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/com --localstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/var --libdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux --includedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --oldincludedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --infodir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/info --mandir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/man --disable-silent-rules --disable-dependency-tracking --with-libtool-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-gnu-ld --enable-shared --enable-languages=c,c++ --enable-threads=posix --enable-multilib --enable-default-pie --enable-c99 --enable-long-long --enable-symvers=gnu --enable-libstdcxx-pch --program-prefix=aarch64-phytec-linux- --without-local-prefix --disable-install-libiberty --disable-libssp --enable-libitm --enable-lto --disable-bootstrap --with-system-zlib --with-linker-hash-style=gnu --enable-linker-build-id --with-ppl=no --with-cloog=no --enable-checking=release --enable-cheaders=c_global --without-isl --with-gxx-include-dir=/not/exist/usr/include/c++/11.4.0 --with-build-time-tools=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot-native/usr/aarch64-phytec-linux/bin --with-sysroot=/not/exist --with-build-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-plugin-ld=ld --enable-poison-system-directories --disable-static --enable-nls --with-glibc-version=2.28 --enable-initfini-array --enable-__cxa_atexit
+Thread model: posix
+Supported LTO compression algorithms: zlib zstd
+gcc version 11.4.0 (GCC) 
+COLLECT_GCC_OPTIONS='-mcpu=cortex-a53' '-march=armv8-a+crc+crypto' '-mbranch-protection=standard' '-fstack-protector-strong' '-O2' '-D' '_FORTIFY_SOURCE=2' '-Wformat=1' '-Wformat-security' '-Werror=format-security' '-O2' '-pipe' '-g' '-feliminate-unused-debug-types' '-v' '-o' 'CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_818ca.dir/'
+ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/cc1plus -quiet -v -isysroot /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux -D_GNU_SOURCE -D _FORTIFY_SOURCE=2 /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_818ca.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -mlittle-endian -mabi=lp64 -g -O2 -O2 -Wformat=1 -Wformat-security -Werror=format-security -version -fstack-protector-strong -feliminate-unused-debug-types -o - |
+ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/as -v --gdwarf-5 -EL -march=armv8-a+crc+crypto -march=armv8-a+crc -mabi=lp64 -o CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.o
+GNU assembler version 2.38 (aarch64-phytec-linux) using BFD version (GNU Binutils) 2.38.20220708
+GNU C++17 (GCC) version 11.4.0 (aarch64-phytec-linux)
+	compiled by GNU C version 11.4.0, GMP version 6.2.1, MPFR version 4.1.1, MPC version 1.2.1, isl version none
+GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+ignoring nonexistent directory "/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/include"
+ignoring nonexistent directory "/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/local/include"
+ignoring nonexistent directory "/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/../../../../../aarch64-phytec-linux/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0
+ /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0/aarch64-phytec-linux
+ /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0/backward
+ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include
+ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include-fixed
+ /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/
+End of search list.
+GNU C++17 (GCC) version 11.4.0 (aarch64-phytec-linux)
+	compiled by GNU C version 11.4.0, GMP version 6.2.1, MPFR version 4.1.1, MPC version 1.2.1, isl version none
+GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+Compiler executable checksum: e07547fb7b4b9cf52e9faae4c702a8a3
+COMPILER_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/
+LIBRARY_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/
+COLLECT_GCC_OPTIONS='-mcpu=cortex-a53' '-march=armv8-a+crc+crypto' '-mbranch-protection=standard' '-fstack-protector-strong' '-O2' '-D' '_FORTIFY_SOURCE=2' '-Wformat=1' '-Wformat-security' '-Werror=format-security' '-O2' '-pipe' '-g' '-feliminate-unused-debug-types' '-v' '-o' 'CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.'
+Linking CXX executable cmTC_818ca
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_818ca.dir/link.txt --verbose=1
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-g++   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux  -O2 -pipe -g -feliminate-unused-debug-types   -Wl,-O1 -Wl,--hash-style=gnu -Wl,--as-needed  -Wl,-z,relro,-z,now -v CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_818ca 
+Using built-in specs.
+COLLECT_GCC=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-g++
+COLLECT_LTO_WRAPPER=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/lto-wrapper
+Target: aarch64-phytec-linux
+Configured with: ../../../../../../work-shared/gcc-11.4.0-r0/gcc-11.4.0/configure --build=x86_64-linux --host=x86_64-phytecsdk-linux --target=aarch64-phytec-linux --prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --exec_prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --bindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --sbindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --libexecdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux --datadir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share --sysconfdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/etc --sharedstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/com --localstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/var --libdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux --includedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --oldincludedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --infodir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/info --mandir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/man --disable-silent-rules --disable-dependency-tracking --with-libtool-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-gnu-ld --enable-shared --enable-languages=c,c++ --enable-threads=posix --enable-multilib --enable-default-pie --enable-c99 --enable-long-long --enable-symvers=gnu --enable-libstdcxx-pch --program-prefix=aarch64-phytec-linux- --without-local-prefix --disable-install-libiberty --disable-libssp --enable-libitm --enable-lto --disable-bootstrap --with-system-zlib --with-linker-hash-style=gnu --enable-linker-build-id --with-ppl=no --with-cloog=no --enable-checking=release --enable-cheaders=c_global --without-isl --with-gxx-include-dir=/not/exist/usr/include/c++/11.4.0 --with-build-time-tools=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot-native/usr/aarch64-phytec-linux/bin --with-sysroot=/not/exist --with-build-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-plugin-ld=ld --enable-poison-system-directories --disable-static --enable-nls --with-glibc-version=2.28 --enable-initfini-array --enable-__cxa_atexit
+Thread model: posix
+Supported LTO compression algorithms: zlib zstd
+gcc version 11.4.0 (GCC) 
+COMPILER_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/
+LIBRARY_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/
+COLLECT_GCC_OPTIONS='-mcpu=cortex-a53' '-march=armv8-a+crc+crypto' '-mbranch-protection=standard' '-fstack-protector-strong' '-O2' '-D' '_FORTIFY_SOURCE=2' '-Wformat=1' '-Wformat-security' '-Werror=format-security' '-O2' '-pipe' '-g' '-feliminate-unused-debug-types' '-v' '-o' 'cmTC_818ca' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_818ca.'
+ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/collect2 -plugin /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/liblto_plugin.so -plugin-opt=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccZNmcRO.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --build-id --eh-frame-hdr --hash-style=gnu -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -pie -o cmTC_818ca /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/Scrt1.o /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crti.o /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtbeginS.o -L/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0 -L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib -L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0 -L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib -O1 --hash-style=gnu --as-needed -z relro -z now CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtendS.o /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crtn.o
+COLLECT_GCC_OPTIONS='-mcpu=cortex-a53' '-march=armv8-a+crc+crypto' '-mbranch-protection=standard' '-fstack-protector-strong' '-O2' '-D' '_FORTIFY_SOURCE=2' '-Wformat=1' '-Wformat-security' '-Werror=format-security' '-O2' '-pipe' '-g' '-feliminate-unused-debug-types' '-v' '-o' 'cmTC_818ca' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_818ca.'
+gmake[1]: Leaving directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp'
+
+
+
+Parsed CXX implicit include dir info from above output: rv=done
+  found start of include info
+  found start of implicit include info
+    add: [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0]
+    add: [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0/aarch64-phytec-linux]
+    add: [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0/backward]
+    add: [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include]
+    add: [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include-fixed]
+    add: [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/]
+  end of search list found
+  collapse include dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0] ==> [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0]
+  collapse include dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0/aarch64-phytec-linux] ==> [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0/aarch64-phytec-linux]
+  collapse include dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0/backward] ==> [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0/backward]
+  collapse include dir [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include] ==> [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include]
+  collapse include dir [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include-fixed] ==> [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include-fixed]
+  collapse include dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/] ==> [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include]
+  implicit include dirs: [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0/aarch64-phytec-linux;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0/backward;/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include;/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include-fixed;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include]
+
+
+Parsed CXX implicit link information from above output:
+  link line regex: [^( *|.*[/\])(aarch64-phytec-linux-ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\]+-)?ld|collect2)[^/\]*( |$)]
+  ignore line: [Change Dir: /home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp]
+  ignore line: []
+  ignore line: [Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_818ca/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_818ca.dir/build.make CMakeFiles/cmTC_818ca.dir/build]
+  ignore line: [gmake[1]: Entering directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp']
+  ignore line: [Building CXX object CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.o]
+  ignore line: [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-g++   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux   -O2 -pipe -g -feliminate-unused-debug-types     -v -o CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.o -c /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp]
+  ignore line: [Using built-in specs.]
+  ignore line: [COLLECT_GCC=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-g++]
+  ignore line: [Target: aarch64-phytec-linux]
+  ignore line: [Configured with: ../../../../../../work-shared/gcc-11.4.0-r0/gcc-11.4.0/configure --build=x86_64-linux --host=x86_64-phytecsdk-linux --target=aarch64-phytec-linux --prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --exec_prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --bindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --sbindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --libexecdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux --datadir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share --sysconfdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/etc --sharedstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/com --localstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/var --libdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux --includedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --oldincludedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --infodir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/info --mandir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/man --disable-silent-rules --disable-dependency-tracking --with-libtool-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-gnu-ld --enable-shared --enable-languages=c,c++ --enable-threads=posix --enable-multilib --enable-default-pie --enable-c99 --enable-long-long --enable-symvers=gnu --enable-libstdcxx-pch --program-prefix=aarch64-phytec-linux- --without-local-prefix --disable-install-libiberty --disable-libssp --enable-libitm --enable-lto --disable-bootstrap --with-system-zlib --with-linker-hash-style=gnu --enable-linker-build-id --with-ppl=no --with-cloog=no --enable-checking=release --enable-cheaders=c_global --without-isl --with-gxx-include-dir=/not/exist/usr/include/c++/11.4.0 --with-build-time-tools=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot-native/usr/aarch64-phytec-linux/bin --with-sysroot=/not/exist --with-build-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-plugin-ld=ld --enable-poison-system-directories --disable-static --enable-nls --with-glibc-version=2.28 --enable-initfini-array --enable-__cxa_atexit]
+  ignore line: [Thread model: posix]
+  ignore line: [Supported LTO compression algorithms: zlib zstd]
+  ignore line: [gcc version 11.4.0 (GCC) ]
+  ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-a53' '-march=armv8-a+crc+crypto' '-mbranch-protection=standard' '-fstack-protector-strong' '-O2' '-D' '_FORTIFY_SOURCE=2' '-Wformat=1' '-Wformat-security' '-Werror=format-security' '-O2' '-pipe' '-g' '-feliminate-unused-debug-types' '-v' '-o' 'CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_818ca.dir/']
+  ignore line: [ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/cc1plus -quiet -v -isysroot /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux -D_GNU_SOURCE -D _FORTIFY_SOURCE=2 /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_818ca.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -mlittle-endian -mabi=lp64 -g -O2 -O2 -Wformat=1 -Wformat-security -Werror=format-security -version -fstack-protector-strong -feliminate-unused-debug-types -o - |]
+  ignore line: [ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/as -v --gdwarf-5 -EL -march=armv8-a+crc+crypto -march=armv8-a+crc -mabi=lp64 -o CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.o]
+  ignore line: [GNU assembler version 2.38 (aarch64-phytec-linux) using BFD version (GNU Binutils) 2.38.20220708]
+  ignore line: [GNU C++17 (GCC) version 11.4.0 (aarch64-phytec-linux)]
+  ignore line: [	compiled by GNU C version 11.4.0  GMP version 6.2.1  MPFR version 4.1.1  MPC version 1.2.1  isl version none]
+  ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+  ignore line: [ignoring nonexistent directory "/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/include"]
+  ignore line: [ignoring nonexistent directory "/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/local/include"]
+  ignore line: [ignoring nonexistent directory "/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/../../../../../aarch64-phytec-linux/include"]
+  ignore line: [#include "..." search starts here:]
+  ignore line: [#include <...> search starts here:]
+  ignore line: [ /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0]
+  ignore line: [ /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0/aarch64-phytec-linux]
+  ignore line: [ /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/c++/11.4.0/backward]
+  ignore line: [ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include]
+  ignore line: [ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/include-fixed]
+  ignore line: [ /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/include/]
+  ignore line: [End of search list.]
+  ignore line: [GNU C++17 (GCC) version 11.4.0 (aarch64-phytec-linux)]
+  ignore line: [	compiled by GNU C version 11.4.0  GMP version 6.2.1  MPFR version 4.1.1  MPC version 1.2.1  isl version none]
+  ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+  ignore line: [Compiler executable checksum: e07547fb7b4b9cf52e9faae4c702a8a3]
+  ignore line: [COMPILER_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/]
+  ignore line: [LIBRARY_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/]
+  ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-a53' '-march=armv8-a+crc+crypto' '-mbranch-protection=standard' '-fstack-protector-strong' '-O2' '-D' '_FORTIFY_SOURCE=2' '-Wformat=1' '-Wformat-security' '-Werror=format-security' '-O2' '-pipe' '-g' '-feliminate-unused-debug-types' '-v' '-o' 'CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.']
+  ignore line: [Linking CXX executable cmTC_818ca]
+  ignore line: [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_818ca.dir/link.txt --verbose=1]
+  ignore line: [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-g++   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux  -O2 -pipe -g -feliminate-unused-debug-types   -Wl -O1 -Wl --hash-style=gnu -Wl --as-needed  -Wl -z relro -z now -v CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_818ca ]
+  ignore line: [Using built-in specs.]
+  ignore line: [COLLECT_GCC=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-g++]
+  ignore line: [COLLECT_LTO_WRAPPER=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/lto-wrapper]
+  ignore line: [Target: aarch64-phytec-linux]
+  ignore line: [Configured with: ../../../../../../work-shared/gcc-11.4.0-r0/gcc-11.4.0/configure --build=x86_64-linux --host=x86_64-phytecsdk-linux --target=aarch64-phytec-linux --prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --exec_prefix=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr --bindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --sbindir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux --libexecdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux --datadir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share --sysconfdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/etc --sharedstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/com --localstatedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/var --libdir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux --includedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --oldincludedir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/include --infodir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/info --mandir=/opt/phytec-ampliphy-vendor-xwayland/4.0.13/sysroots/x86_64-phytecsdk-linux/usr/share/man --disable-silent-rules --disable-dependency-tracking --with-libtool-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-gnu-ld --enable-shared --enable-languages=c,c++ --enable-threads=posix --enable-multilib --enable-default-pie --enable-c99 --enable-long-long --enable-symvers=gnu --enable-libstdcxx-pch --program-prefix=aarch64-phytec-linux- --without-local-prefix --disable-install-libiberty --disable-libssp --enable-libitm --enable-lto --disable-bootstrap --with-system-zlib --with-linker-hash-style=gnu --enable-linker-build-id --with-ppl=no --with-cloog=no --enable-checking=release --enable-cheaders=c_global --without-isl --with-gxx-include-dir=/not/exist/usr/include/c++/11.4.0 --with-build-time-tools=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot-native/usr/aarch64-phytec-linux/bin --with-sysroot=/not/exist --with-build-sysroot=/home/lokesh/yocto_23.1/build/tmp/work/x86_64-nativesdk-phytecsdk-linux/gcc-cross-canadian-aarch64/11.4.0-r0/recipe-sysroot --with-plugin-ld=ld --enable-poison-system-directories --disable-static --enable-nls --with-glibc-version=2.28 --enable-initfini-array --enable-__cxa_atexit]
+  ignore line: [Thread model: posix]
+  ignore line: [Supported LTO compression algorithms: zlib zstd]
+  ignore line: [gcc version 11.4.0 (GCC) ]
+  ignore line: [COMPILER_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/]
+  ignore line: [LIBRARY_PATH=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/:/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/]
+  ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-a53' '-march=armv8-a+crc+crypto' '-mbranch-protection=standard' '-fstack-protector-strong' '-O2' '-D' '_FORTIFY_SOURCE=2' '-Wformat=1' '-Wformat-security' '-Werror=format-security' '-O2' '-pipe' '-g' '-feliminate-unused-debug-types' '-v' '-o' 'cmTC_818ca' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_818ca.']
+  link line: [ /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/collect2 -plugin /home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/liblto_plugin.so -plugin-opt=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/lto-wrapper -plugin-opt=-fresolution=/tmp/ccZNmcRO.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --build-id --eh-frame-hdr --hash-style=gnu -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux -pie -o cmTC_818ca /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/Scrt1.o /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crti.o /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtbeginS.o -L/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0 -L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib -L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0 -L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib -O1 --hash-style=gnu --as-needed -z relro -z now CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtendS.o /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crtn.o]
+    arg [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/collect2] ==> ignore
+    arg [-plugin] ==> ignore
+    arg [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/liblto_plugin.so] ==> ignore
+    arg [-plugin-opt=/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/libexec/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0/lto-wrapper] ==> ignore
+    arg [-plugin-opt=-fresolution=/tmp/ccZNmcRO.res] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+    arg [-plugin-opt=-pass-through=-lc] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+    arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+    arg [--sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux] ==> ignore
+    arg [--build-id] ==> ignore
+    arg [--eh-frame-hdr] ==> ignore
+    arg [--hash-style=gnu] ==> ignore
+    arg [-dynamic-linker] ==> ignore
+    arg [/lib/ld-linux-aarch64.so.1] ==> ignore
+    arg [-X] ==> ignore
+    arg [-EL] ==> ignore
+    arg [-maarch64linux] ==> ignore
+    arg [-pie] ==> ignore
+    arg [-o] ==> ignore
+    arg [cmTC_818ca] ==> ignore
+    arg [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/Scrt1.o] ==> obj [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/Scrt1.o]
+    arg [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crti.o] ==> obj [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crti.o]
+    arg [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtbeginS.o] ==> obj [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtbeginS.o]
+    arg [-L/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0] ==> dir [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0]
+    arg [-L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib] ==> dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib]
+    arg [-L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0] ==> dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0]
+    arg [-L/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib] ==> dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib]
+    arg [-O1] ==> ignore
+    arg [--hash-style=gnu] ==> ignore
+    arg [--as-needed] ==> ignore
+    arg [-zrelro] ==> ignore
+    arg [-znow] ==> ignore
+    arg [CMakeFiles/cmTC_818ca.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+    arg [-lstdc++] ==> lib [stdc++]
+    arg [-lm] ==> lib [m]
+    arg [-lgcc_s] ==> lib [gcc_s]
+    arg [-lgcc] ==> lib [gcc]
+    arg [-lc] ==> lib [c]
+    arg [-lgcc_s] ==> lib [gcc_s]
+    arg [-lgcc] ==> lib [gcc]
+    arg [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtendS.o] ==> obj [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtendS.o]
+    arg [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crtn.o] ==> obj [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crtn.o]
+  collapse library dir [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0] ==> [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0]
+  collapse library dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib] ==> [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib]
+  collapse library dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0] ==> [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0]
+  collapse library dir [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib] ==> [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib]
+  implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+  implicit objs: [/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/Scrt1.o;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crti.o;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtbeginS.o;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0/crtendS.o;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/crtn.o]
+  implicit dirs: [/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/lib/aarch64-phytec-linux/gcc/aarch64-phytec-linux/11.4.0;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/lib;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/aarch64-phytec-linux/11.4.0;/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib]
+  implicit fwks: []
+
+
+Determining if the include file pthread.h exists passed with the following output:
+Change Dir: /home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_82c67/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_82c67.dir/build.make CMakeFiles/cmTC_82c67.dir/build
+gmake[1]: Entering directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_82c67.dir/CheckIncludeFile.c.o
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-gcc   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux   -O2 -pipe -g -feliminate-unused-debug-types   -o CMakeFiles/cmTC_82c67.dir/CheckIncludeFile.c.o -c "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp/CheckIncludeFile.c"
+Linking C executable cmTC_82c67
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_82c67.dir/link.txt --verbose=1
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-gcc   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux  -O2 -pipe -g -feliminate-unused-debug-types   -Wl,-O1 -Wl,--hash-style=gnu -Wl,--as-needed  -Wl,-z,relro,-z,now  CMakeFiles/cmTC_82c67.dir/CheckIncludeFile.c.o -o cmTC_82c67 
+gmake[1]: Leaving directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp'
+
+
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD succeeded with the following output:
+Change Dir: /home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_a658c/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_a658c.dir/build.make CMakeFiles/cmTC_a658c.dir/build
+gmake[1]: Entering directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_a658c.dir/src.c.o
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-gcc   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux -DCMAKE_HAVE_LIBC_PTHREAD  -O2 -pipe -g -feliminate-unused-debug-types   -o CMakeFiles/cmTC_a658c.dir/src.c.o -c "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp/src.c"
+Linking C executable cmTC_a658c
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a658c.dir/link.txt --verbose=1
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-gcc   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux  -O2 -pipe -g -feliminate-unused-debug-types   -Wl,-O1 -Wl,--hash-style=gnu -Wl,--as-needed  -Wl,-z,relro,-z,now  CMakeFiles/cmTC_a658c.dir/src.c.o -o cmTC_a658c 
+gmake[1]: Leaving directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp'
+
+
+Source file was:
+#include <pthread.h>
+
+static void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_cancel(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Performing C++ SOURCE FILE Test HAVE_STDATOMIC succeeded with the following output:
+Change Dir: /home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_2f2cb/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_2f2cb.dir/build.make CMakeFiles/cmTC_2f2cb.dir/build
+gmake[1]: Entering directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_2f2cb.dir/src.cxx.o
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-g++   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux -DHAVE_STDATOMIC  -O2 -pipe -g -feliminate-unused-debug-types   -o CMakeFiles/cmTC_2f2cb.dir/src.cxx.o -c "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp/src.cxx"
+Linking CXX executable cmTC_2f2cb
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2f2cb.dir/link.txt --verbose=1
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-g++   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux  -O2 -pipe -g -feliminate-unused-debug-types   -Wl,-O1 -Wl,--hash-style=gnu -Wl,--as-needed  -Wl,-z,relro,-z,now  CMakeFiles/cmTC_2f2cb.dir/src.cxx.o -o cmTC_2f2cb 
+gmake[1]: Leaving directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp'
+
+
+Source file was:
+#include <atomic>
+#include <cstdint>
+
+int main(int, char **)
+{
+    volatile std::atomic<char>    size_1;
+    volatile std::atomic<short>   size_2;
+    volatile std::atomic<int>     size_4;
+    volatile std::atomic<int64_t> size_8;
+
+    ++size_1;
+    ++size_2;
+    ++size_4;
+    ++size_8;
+
+    (void)size_1.load(std::memory_order_relaxed);
+    (void)size_2.load(std::memory_order_relaxed);
+    (void)size_4.load(std::memory_order_relaxed);
+    (void)size_8.load(std::memory_order_relaxed);
+
+    return 0;
+}
+Performing C++ SOURCE FILE Test HAVE_EGL succeeded with the following output:
+Change Dir: /home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_1ee46/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_1ee46.dir/build.make CMakeFiles/cmTC_1ee46.dir/build
+gmake[1]: Entering directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_1ee46.dir/src.cxx.o
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-g++   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux -DHAVE_EGL -DLINUX -DWL_EGL_PLATFORM  -O2 -pipe -g -feliminate-unused-debug-types   -o CMakeFiles/cmTC_1ee46.dir/src.cxx.o -c "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp/src.cxx"
+Linking CXX executable cmTC_1ee46
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1ee46.dir/link.txt --verbose=1
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-g++   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux  -O2 -pipe -g -feliminate-unused-debug-types   -Wl,-O1 -Wl,--hash-style=gnu -Wl,--as-needed  -Wl,-z,relro,-z,now  CMakeFiles/cmTC_1ee46.dir/src.cxx.o -o cmTC_1ee46  /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/libEGL.so 
+gmake[1]: Leaving directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp'
+
+
+Source file was:
+
+#include <EGL/egl.h>
+
+int main(int, char **) {
+    EGLint x = 0; EGLDisplay dpy = 0; EGLContext ctx = 0;
+    eglDestroyContext(dpy, ctx);
+}
+Performing C++ SOURCE FILE Test HAVE_GLESv2 succeeded with the following output:
+Change Dir: /home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_e0c93/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_e0c93.dir/build.make CMakeFiles/cmTC_e0c93.dir/build
+gmake[1]: Entering directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_e0c93.dir/src.cxx.o
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-g++   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux -DHAVE_GLESv2  -O2 -pipe -g -feliminate-unused-debug-types   -o CMakeFiles/cmTC_e0c93.dir/src.cxx.o -c "/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp/src.cxx"
+Linking CXX executable cmTC_e0c93
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e0c93.dir/link.txt --verbose=1
+/home/user/QT6_Toolchain/sysroots/x86_64-phytecsdk-linux/usr/bin/aarch64-phytec-linux/aarch64-phytec-linux-g++   -mcpu=cortex-a53 -march=armv8-a+crc+crypto -mbranch-protection=standard -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux --sysroot=/home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux  -O2 -pipe -g -feliminate-unused-debug-types   -Wl,-O1 -Wl,--hash-style=gnu -Wl,--as-needed  -Wl,-z,relro,-z,now  CMakeFiles/cmTC_e0c93.dir/src.cxx.o -o cmTC_e0c93  /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/libGLESv2.so /home/user/QT6_Toolchain/sysroots/cortexa53-crypto-phytec-linux/usr/lib/libEGL.so 
+gmake[1]: Leaving directory '/home/user/harsh_workspace/Fast Charger/Fast Charger/UltraFastCharger/build/CMakeFiles/CMakeTmp'
+
+
+Source file was:
+
+#ifdef __APPLE__
+#  include <OpenGLES/ES2/gl.h>
+#else
+#  define GL_GLEXT_PROTOTYPES
+#  include <GLES2/gl2.h>
+#endif
+
+int main(int, char **) {
+    glUniform1f(1, GLfloat(1.0));
+    glClear(GL_COLOR_BUFFER_BIT);
+}

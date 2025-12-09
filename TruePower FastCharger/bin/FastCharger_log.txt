@@ -1,0 +1,615 @@
+2025-09-15 12:37:19.793 [Info] "FastCharger" "1.2.2"
+2025-09-15 12:37:19.799 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Italic-VariableFont_wght.ttf" : ("Montserrat")
+2025-09-15 12:37:19.799 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-VariableFont_wght.ttf" : ("Montserrat")
+2025-09-15 12:37:19.799 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-BlackItalic.ttf" : ("Montserrat")
+2025-09-15 12:37:19.799 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-ExtraBoldItalic.ttf" : ("Montserrat")
+2025-09-15 12:37:19.799 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-BoldItalic.ttf" : ("Montserrat")
+2025-09-15 12:37:19.800 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-SemiBoldItalic.ttf" : ("Montserrat")
+2025-09-15 12:37:19.800 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-MediumItalic.ttf" : ("Montserrat")
+2025-09-15 12:37:19.800 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Italic.ttf" : ("Montserrat")
+2025-09-15 12:37:19.800 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-LightItalic.ttf" : ("Montserrat")
+2025-09-15 12:37:19.800 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-ExtraLightItalic.ttf" : ("Montserrat")
+2025-09-15 12:37:19.800 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-ThinItalic.ttf" : ("Montserrat")
+2025-09-15 12:37:19.800 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Black.ttf" : ("Montserrat")
+2025-09-15 12:37:19.800 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-ExtraBold.ttf" : ("Montserrat")
+2025-09-15 12:37:19.801 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Bold.ttf" : ("Montserrat")
+2025-09-15 12:37:19.801 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-SemiBold.ttf" : ("Montserrat")
+2025-09-15 12:37:19.801 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Medium.ttf" : ("Montserrat")
+2025-09-15 12:37:19.801 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Regular.ttf" : ("Montserrat")
+2025-09-15 12:37:19.801 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Light.ttf" : ("Montserrat")
+2025-09-15 12:37:19.801 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-ExtraLight.ttf" : ("Montserrat")
+2025-09-15 12:37:19.801 [Info] Loaded font families from "/fonts/Montserrat/Montserrat-Thin.ttf" : ("Montserrat")
+2025-09-15 12:37:19.801 [Info] Current working directory: "/home/user/harsh_workspace/Fast Charger/Fast Charger/TruePower FastCharger/bin"
+2025-09-15 12:37:19.801 [Info] ls : (".", "..", "config.ini", "ev2", "FastCharger_log.txt", "fonts", "GunA.jpeg", "GunB.jpeg", "plugins")
+2025-09-15 12:37:19.801 [Info] ls plugins/ : (".", "..", "libMqttPlugin.so", "libMqttPlugin.so.1", "libMqttPlugin.so.1.0", "libMqttPlugin.so.1.0.0")
+2025-09-15 12:37:19.801 [Debug] void SettingsManager::readDisplayModeConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/TruePower FastCharger/bin/config.ini"
+2025-09-15 12:37:19.802 [Debug] void SettingsManager::readServerConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/TruePower FastCharger/bin/config.ini"
+2025-09-15 12:37:19.802 [Debug] void SettingsManager::readUserCredentialConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/TruePower FastCharger/bin/config.ini"
+2025-09-15 12:37:19.802 [Debug] Set Password : "91b4d142823f7d20c5f08df69122de43f35f057a988d9619f6d3138485c9a203" 
+
+2025-09-15 12:37:19.802 [Debug] void SettingsManager::readModulePowerConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/TruePower FastCharger/bin/config.ini"
+2025-09-15 12:37:19.802 [Debug] void SettingsManager::readDisplayModeConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/TruePower FastCharger/bin/config.ini"
+2025-09-15 12:37:19.802 [Debug] void SettingsManager::readServerConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/TruePower FastCharger/bin/config.ini"
+2025-09-15 12:37:19.802 [Debug] void SettingsManager::readUserCredentialConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/TruePower FastCharger/bin/config.ini"
+2025-09-15 12:37:19.802 [Debug] Set Password : "91b4d142823f7d20c5f08df69122de43f35f057a988d9619f6d3138485c9a203" 
+
+2025-09-15 12:37:19.802 [Debug] void SettingsManager::readModulePowerConfig() "/home/user/harsh_workspace/Fast Charger/Fast Charger/TruePower FastCharger/bin/config.ini"
+2025-09-15 12:37:19.802 [Debug] void DeviceCommunicator::loadPlugins() "libMqttPlugin.so"
+2025-09-15 12:37:19.804 [Debug] void DeviceCommunicator::loadPlugins() Device Plugin Loaded successfully!!!!
+2025-09-15 12:37:19.804 [Debug] BackgroundServiceManager::BackgroundServiceManager(QObject*) mainServiceStartArguments : ("start", "charger-py.service")
+2025-09-15 12:37:19.804 [Debug] BackgroundServiceManager::BackgroundServiceManager(QObject*) manualServiceStartArguments : ("start", "manual-240.service")
+2025-09-15 12:37:19.804 [Debug] BackgroundServiceManager::BackgroundServiceManager(QObject*) mainServiceStopArguments : ("stop", "charger-py.service")
+2025-09-15 12:37:19.804 [Debug] BackgroundServiceManager::BackgroundServiceManager(QObject*) manualServiceStopArguments : ("stop", "manual-240.service")
+2025-09-15 12:37:19.990 [Debug] Custom Density :1
+2025-09-15 12:37:19.990 [Debug] Display Width :1920
+2025-09-15 12:37:19.990 [Debug] Display Height :1080
+2025-09-15 12:37:19.990 [Debug] Display Mode :true
+2025-09-15 12:37:19.990 [Debug] In MainWindow.qml onCompleted
+2025-09-15 12:37:19.990 [Warning] qrc:/qml/Components/ModuleInput.qml:306: TypeError: Cannot read property 'inputFieldText' of null
+2025-09-15 12:37:19.990 [Warning] qrc:/qml/Components/WattSwitchButtons.qml:86: TypeError: Value is null and could not be converted to an object
+2025-09-15 12:37:19.990 [Debug] In ContentArea.qml onCompleted
+2025-09-15 12:37:19.994 [Debug] divider color:  #85abd1
+2025-09-15 12:37:19.996 [Debug] Charging Screen visibility changed false
+2025-09-15 12:37:19.996 [Debug] elapsedTime Time:0:00
+2025-09-15 12:37:19.997 [Debug] onChargingDurationChanged:  0 Hours 0 Minutes
+2025-09-15 12:37:19.998 [Debug] Previous State: 1, Current State: 1
+2025-09-15 12:37:19.998 [Debug] Transitioning to StandBy
+2025-09-15 12:37:19.998 [Debug] State changed to: StandBy
+2025-09-15 12:37:20.026 [Debug] In ChargerGunContent.qml onCompleted
+2025-09-15 12:37:20.026 [Debug] pkh: 0
+2025-09-15 12:37:20.026 [Warning] qrc:/qml/ChargingInfo.qml:204: ReferenceError: totalCharge is not defined
+2025-09-15 12:37:20.026 [Debug] In ChargerGunContent.qml onCompleted
+2025-09-15 12:37:20.026 [Debug] In Summary.qml onCompleted Date: 05 September 2025
+2025-09-15 12:37:20.026 [Warning] qrc:/qml/Components/Summary.qml:90:17: Unable to assign [undefined] to QColor
+2025-09-15 12:37:20.027 [Debug] divider color:  #85abd1
+2025-09-15 12:37:20.028 [Debug] divider color:  #85abd1
+2025-09-15 12:37:20.029 [Debug] In ChargerGunContent.qml onDestruction
+2025-09-15 12:37:20.029 [Debug] In ChargerInfo.qml onDestruction
+2025-09-15 12:37:20.029 [Debug] In ChargerGunContent.qml onDestruction
+2025-09-15 12:37:20.029 [Debug] In Summary.qml onDestruction Date: 05 September 2025
+2025-09-15 12:37:20.029 [Debug] Charging Screen visibility changed false
+2025-09-15 12:37:20.029 [Debug] elapsedTime Time:0:00
+2025-09-15 12:37:20.030 [Debug] onChargingDurationChanged:  0 Hours 0 Minutes
+2025-09-15 12:37:20.030 [Debug] Previous State: 1, Current State: 1
+2025-09-15 12:37:20.030 [Debug] Transitioning to StandBy
+2025-09-15 12:37:20.030 [Debug] State changed to: StandBy
+2025-09-15 12:37:20.032 [Debug] In ChargerGunContent.qml onCompleted
+2025-09-15 12:37:20.032 [Debug] pkh: 0
+2025-09-15 12:37:20.032 [Warning] qrc:/qml/ChargingInfo.qml:204: ReferenceError: totalCharge is not defined
+2025-09-15 12:37:20.032 [Debug] In ChargerGunContent.qml onCompleted
+2025-09-15 12:37:20.032 [Debug] In Summary.qml onCompleted Date: 05 September 2025
+2025-09-15 12:37:20.032 [Warning] qrc:/qml/Components/Summary.qml:90:17: Unable to assign [undefined] to QColor
+2025-09-15 12:37:20.032 [Debug] Charging Screen visibility changed false
+2025-09-15 12:37:20.032 [Debug] elapsedTime Time:0:00
+2025-09-15 12:37:20.033 [Debug] onChargingDurationChanged:  7 Hours 11 Minutes
+2025-09-15 12:37:20.033 [Debug] Previous State: 1, Current State: 1
+2025-09-15 12:37:20.033 [Debug] Transitioning to StandBy
+2025-09-15 12:37:20.033 [Debug] State changed to: StandBy
+2025-09-15 12:37:20.035 [Debug] In ChargerGunContent.qml onCompleted
+2025-09-15 12:37:20.036 [Debug] pkh: 0
+2025-09-15 12:37:20.036 [Warning] qrc:/qml/ChargingInfo.qml:204: ReferenceError: totalCharge is not defined
+2025-09-15 12:37:20.036 [Debug] In ChargerGunContent.qml onCompleted
+2025-09-15 12:37:20.036 [Debug] In Summary.qml onCompleted Date: 05 September 2025
+2025-09-15 12:37:20.036 [Warning] qrc:/qml/Components/Summary.qml:90:17: Unable to assign [undefined] to QColor
+2025-09-15 12:37:20.036 [Debug] void DeviceCommunicator::setHostName(const QString&) "localhost"
+2025-09-15 12:37:20.036 [Debug] void DeviceCommunicator::setPort(qint16) 1883
+2025-09-15 12:37:20.036 [Debug] void MqttClient::onMqttStateChanged(QMqttClient::ClientState) QMqttClient::Connecting
+2025-09-15 12:37:20.036 [Info] void DeviceCommunicator::onConnectionStateChanged(const ConnectionState&) 1
+2025-09-15 12:37:20.036 [Debug] void Backend::loadQrCodeUrl()
+2025-09-15 12:37:20.036 [Debug] ("GunA.jpeg", "GunB.jpeg")
+2025-09-15 12:37:20.036 [Debug] Image url:  QUrl("file:///home/user/harsh_workspace/Fast Charger/Fast Charger/TruePower FastCharger/bin/GunA.jpeg")
+2025-09-15 12:37:20.040 [Debug] Image url:  QUrl("file:///home/user/harsh_workspace/Fast Charger/Fast Charger/TruePower FastCharger/bin/GunB.jpeg")
+2025-09-15 12:37:20.044 [Debug] Width:  928
+2025-09-15 12:37:20.044 [Debug] height:  897
+2025-09-15 12:37:20.044 [Debug] Width:  929
+2025-09-15 12:37:20.044 [Debug] height:  897
+2025-09-15 12:37:20.123 [Debug] void MqttClient::onMqttStateChanged(QMqttClient::ClientState) QMqttClient::Connected
+2025-09-15 12:37:20.123 [Info] void DeviceCommunicator::onConnectionStateChanged(const ConnectionState&) 2
+2025-09-15 12:37:20.123 [Debug] void DeviceCommunicator::onConnectionStateChanged(const ConnectionState&) Connected. Subscribing to topics
+2025-09-15 12:37:20.123 [Debug] void DeviceCommunicator::subscribeToGeneralTopics() Start
+2025-09-15 12:37:20.123 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/readiness" 0
+2025-09-15 12:37:20.123 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/ocpp_connection_status" 0
+2025-09-15 12:37:20.123 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/1/em/log" 0
+2025-09-15 12:37:20.123 [Debug] isVSeccReadinessSubscribed : true
+2025-09-15 12:37:20.123 [Debug] isOcppConnectionStatusSubscribed : true
+2025-09-15 12:37:20.123 [Debug] isEmLogSubscribed : true
+2025-09-15 12:37:20.123 [Debug] void DeviceCommunicator::subscribeToGeneralTopics() End
+2025-09-15 12:37:20.123 [Warning] void DeviceCommunicator::onConnectionStateChanged(const ConnectionState&) Invalid Service Mode
+2025-09-15 12:37:22.862 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/readiness" "ready"
+2025-09-15 12:37:22.862 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/readiness" "ready"
+2025-09-15 12:37:22.862 [Info] void Backend::onVSeccReadinessChanged(const QByteArray&) "ready"
+2025-09-15 12:37:22.862 [Info] void Backend::switchToAutoMode() Start
+2025-09-15 12:37:22.862 [Info] void DeviceCommunicator::switchToAutoMode()
+2025-09-15 12:37:22.862 [Debug] void DeviceCommunicator::unsubscribeToManualModeTopics()
+2025-09-15 12:37:22.862 [Info] virtual void MqttClient::unsubscribe(QString) "VOLTAGE_2ND_1"
+2025-09-15 12:37:22.862 [Info] virtual void MqttClient::unsubscribe(QString) "VOLTAGE_2ND_2"
+2025-09-15 12:37:22.862 [Info] virtual void MqttClient::unsubscribe(QString) "CURRENT_2ND_1"
+2025-09-15 12:37:22.862 [Info] virtual void MqttClient::unsubscribe(QString) "CURRENT_2ND_2"
+2025-09-15 12:37:22.862 [Debug] void DeviceCommunicator::subscribeToAutoModeTopics()
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/1/ev/cp_state" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/1/status/charging_authorization_state" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/1/ev/ev_error_code" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/1/status/components/report_failure" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/1/status/availability" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/1/preview/stop_charging" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/1/status/charging_session_state" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/1/em/transferred_energy" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/1/ev/soc" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/1/pe/measured_voltage" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/1/pe/measured_current" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/1/ev/requested_voltage" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/1/ev/requested_current" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/1/ocpp/transaction_id" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/io/t_in/1/temperature" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/2/ev/cp_state" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/2/status/charging_authorization_state" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/2/ev/ev_error_code" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/2/status/components/report_failure" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/2/status/availability" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/2/preview/stop_charging" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/io/t_in/3/temperature" 0
+2025-09-15 12:37:22.862 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/2/status/charging_session_state" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/2/em/transferred_energy" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/2/ev/soc" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/2/pe/measured_voltage" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/2/pe/measured_current" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/2/ev/requested_voltage" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/2/ev/requested_current" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/connector/2/ocpp/transaction_id" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/tariff_raw" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/tariff" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/io/d_in/1/value" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/io/d_in/2/value" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/io/d_in/3/value" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/io/d_in/4/value" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/io/d_in/5/value" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/io/d_in/6/value" 0
+2025-09-15 12:37:22.863 [Info] virtual bool MqttClient::subscribe(QString, qint8) "vsecc/io/d_in/7/value" 0
+2025-09-15 12:37:22.863 [Debug] GunA CpStateSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunA EvAutorizationStateSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunA EvErrorCodeSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunA ComponentFailureSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunA AvailabilitySubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunA StopChargingSubscriced : true
+2025-09-15 12:37:22.863 [Debug] GunA ChargingSessionStateSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunA TransferredEnergySubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunA StateOfChargeSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunA MeasureVoltageSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunA MeasureCurrentSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunA RequestedVoltageSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunA RequestedCurrentSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunA TransactionIdSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunA TempSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunB CpStateSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunB EvAutorizationStateSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunB EvErrorCodeSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunB ComponentFailureSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunB AvailabilitySubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunB StopChargingSubscriced : true
+2025-09-15 12:37:22.863 [Debug] GunB ChargingSessionStateSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunB TransferredEnergySubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunB StateOfChargeSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunB MeasureVoltageSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunB MeasureCurrentSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunB RequestedVoltageSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunB RequestedCurrentSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunB TransactionIdSubscribed : true
+2025-09-15 12:37:22.863 [Debug] GunB TempSubscribed : true
+2025-09-15 12:37:22.863 [Debug] PhaseFailureSubscribed:  true
+2025-09-15 12:37:22.864 [Debug] PowerLossSubscribed:  true
+2025-09-15 12:37:22.864 [Debug] DoorOpenSubscribed:  true
+2025-09-15 12:37:22.864 [Debug] IsolationFailureGunBSubscribed:  true
+2025-09-15 12:37:22.864 [Debug] IsolationFailureGunASubscribed:  true
+2025-09-15 12:37:22.864 [Debug] ELR_SPDerrorSubscribed:  true
+2025-09-15 12:37:22.864 [Debug] EmergencyPressedSubscribed:  true
+2025-09-15 12:37:22.864 [Info] void DeviceCommunicator::setServiceMode(Enums::ServiceMode) m_serviceMode:  0 newServiceMode:  1
+2025-09-15 12:37:22.864 [Info] void Backend::switchToAutoMode() End
+2025-09-15 12:37:22.864 [Info] void BackgroundServiceManager::switchToAutoMode() Start
+2025-09-15 12:37:22.864 [Info] void BackgroundServiceManager::setServiceMode(Enums::ServiceMode) ServiceMode : 1
+2025-09-15 12:37:22.864 [Info] void BackgroundServiceManager::setServiceMode(Enums::ServiceMode) AutoMode Start
+2025-09-15 12:37:22.864 [Info] void BackgroundServiceManager::stopManualService() Start
+2025-09-15 12:37:22.864 [Info] void BackgroundServiceManager::onServiceStateChanged() MainServiceState:  QProcess::NotRunning ManualServiceState:  QProcess::Starting
+2025-09-15 12:37:22.870 [Info] void BackgroundServiceManager::onServiceStateChanged() MainServiceState:  QProcess::NotRunning ManualServiceState:  QProcess::Running
+2025-09-15 12:37:22.870 [Info] void BackgroundServiceManager::stopManualService() End true QProcess::Running
+2025-09-15 12:37:22.870 [Info] void BackgroundServiceManager::startMainService() Start "/bin/systemctl" ("start", "charger-py.service")
+2025-09-15 12:37:22.870 [Info] void BackgroundServiceManager::onServiceStateChanged() MainServiceState:  QProcess::Starting ManualServiceState:  QProcess::Running
+2025-09-15 12:37:22.875 [Info] void BackgroundServiceManager::onServiceStateChanged() MainServiceState:  QProcess::Running ManualServiceState:  QProcess::Running
+2025-09-15 12:37:22.875 [Info] void BackgroundServiceManager::startMainService() End true QProcess::Running
+2025-09-15 12:37:22.875 [Info] void BackgroundServiceManager::setServiceMode(Enums::ServiceMode) AutoMode End
+2025-09-15 12:37:22.875 [Info] void BackgroundServiceManager::setServiceMode(Enums::ServiceMode) End
+2025-09-15 12:37:22.875 [Info] void BackgroundServiceManager::switchToAutoMode() End
+2025-09-15 12:37:24.568 [Info] void BackgroundServiceManager::onServiceStateChanged() MainServiceState:  QProcess::Running ManualServiceState:  QProcess::NotRunning
+2025-09-15 12:37:24.874 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/cp_state" "state_a"
+2025-09-15 12:37:24.874 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/cp_state" "state_a"
+2025-09-15 12:37:24.874 [Debug] void ChargerGunInfoViewModel::onCpStateChanged(int, const QByteArray&) 0 "state_a"
+2025-09-15 12:37:24.875 [Info] void ChargerGunInfo::setCurrentCpState(Enums::CpState) "A" false 1
+2025-09-15 12:37:24.875 [Debug] void ChargerGunInfo::setIsBlockedUpdatingChargingStateDisplayText(bool) newIsBlockedUpdatingChargingStateDisplayText:  false
+2025-09-15 12:37:24.875 [Debug] In onIsChargerOperativeChanged:  1
+2025-09-15 12:37:24.876 [Debug] Closing Error/failure popup if visible
+2025-09-15 12:37:24.876 [Debug] void Backend::closeAllErrorPopups()
+2025-09-15 12:37:24.876 [Debug] void ChargerGunInfo::setToDefaultValues()
+2025-09-15 12:37:24.876 [Debug] void ChargerGunInfo::setSocInPercentage(int)  m_socInPercentage:  0
+2025-09-15 12:37:24.876 [Info] void ChargerGunInfo::setTimeInChargingState(int) 0
+2025-09-15 12:37:24.876 [Debug] void ChargerGunInfo::setIsBlockedUpdatingChargingStateDisplayText(bool) newIsBlockedUpdatingChargingStateDisplayText:  false
+2025-09-15 12:37:24.876 [Debug] void ChargerGunInfo::setChargingStateDisplayText(const QString&)  newChargingStateDisplayText:  "pending"
+2025-09-15 12:37:25.099 [Info] void BackgroundServiceManager::onServiceStateChanged() MainServiceState:  QProcess::NotRunning ManualServiceState:  QProcess::NotRunning
+2025-09-15 12:37:28.888 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/io/d_in/7/value" "0"
+2025-09-15 12:37:28.888 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/io/d_in/7/value" "0"
+2025-09-15 12:37:28.888 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) emergencyButtonPressed :  "0"
+2025-09-15 12:37:28.888 [Debug] void Backend::onEmergencyButtonPressed(const QByteArray&) Emitting  true
+2025-09-15 12:37:28.888 [Debug] void Backend::onEmergencyButtonPressed(const QByteArray&) Push in Stack  Emergency Pressed
+2025-09-15 12:37:28.888 [Debug] void Backend::pushErrorPopup(QString) "Emergency Pressed"
+2025-09-15 12:37:28.889 [Debug] PopupScreen visible:  true
+2025-09-15 12:37:28.890 [Debug] Message: Emergency Pressed
+2025-09-15 12:37:30.898 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/io/d_in/7/value" "1"
+2025-09-15 12:37:30.898 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/io/d_in/7/value" "1"
+2025-09-15 12:37:30.898 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) emergencyButtonPressed :  "1"
+2025-09-15 12:37:30.898 [Debug] void Backend::onEmergencyButtonPressed(const QByteArray&) Emitting  false
+2025-09-15 12:37:30.898 [Debug] void Backend::onEmergencyButtonPressed(const QByteArray&) Closing Emergency Pressed
+2025-09-15 12:37:30.898 [Debug] void Backend::popErrorPopup(QString) "Emergency Pressed"
+2025-09-15 12:37:30.898 [Debug] PopupScreen visible:  false
+2025-09-15 12:37:30.898 [Debug] error info is nullptr
+2025-09-15 12:37:32.905 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/status/availability" "inoperative"
+2025-09-15 12:37:32.905 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/status/availability" "inoperative"
+2025-09-15 12:37:32.905 [Info] void ChargerGunInfo::stopTimeInChargingStateTimer()
+2025-09-15 12:37:32.906 [Debug] In onIsChargerOperativeChanged:  0
+2025-09-15 12:37:32.906 [Warning] onErrorOrComponentFailureOccured
+2025-09-15 12:37:32.906 [Debug] void Backend::pushbackErrorPoup(QString) "Charger Inoperative"
+2025-09-15 12:37:32.906 [Debug] void Backend::pushErrorPopup(QString) "Charger Inoperative"
+2025-09-15 12:37:32.906 [Debug] PopupScreen visible:  true
+2025-09-15 12:37:32.906 [Debug] Message: Charger Inoperative
+2025-09-15 12:37:34.913 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/io/d_in/3/value" "0"
+2025-09-15 12:37:34.913 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/io/d_in/3/value" "0"
+2025-09-15 12:37:34.914 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) doorOpenChanged :  "0"
+2025-09-15 12:37:34.914 [Debug] void Backend::onDoorOpenChanged(const QByteArray&) Emitting  true
+2025-09-15 12:37:34.914 [Debug] void Backend::onDoorOpenChanged(const QByteArray&) Push in Stack  DoorOpen
+2025-09-15 12:37:34.914 [Debug] void Backend::pushErrorPopup(QString) "DoorOpen"
+2025-09-15 12:37:34.914 [Debug] Message: DoorOpen
+2025-09-15 12:37:36.923 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/io/d_in/3/value" "1"
+2025-09-15 12:37:36.923 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/io/d_in/3/value" "1"
+2025-09-15 12:37:36.923 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) doorOpenChanged :  "1"
+2025-09-15 12:37:36.923 [Debug] void Backend::onDoorOpenChanged(const QByteArray&) Emitting  false
+2025-09-15 12:37:36.923 [Debug] void Backend::onDoorOpenChanged(const QByteArray&) Closing DoorOpen
+2025-09-15 12:37:36.923 [Debug] void Backend::popErrorPopup(QString) "DoorOpen"
+2025-09-15 12:37:36.924 [Debug] Message: Charger Inoperative
+2025-09-15 12:37:38.931 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/io/d_in/1/value" "0"
+2025-09-15 12:37:38.931 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/io/d_in/1/value" "0"
+2025-09-15 12:37:38.932 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) phaseFailureChanged :  "0"
+2025-09-15 12:37:38.932 [Debug] void Backend::onPhaseFailureChanged(const QByteArray&) Emitting  true
+2025-09-15 12:37:38.932 [Debug] void Backend::onPhaseFailureChanged(const QByteArray&) Push in Stack  isPhaseFailureChanged
+2025-09-15 12:37:38.932 [Debug] void Backend::pushErrorPopup(QString) "Phasefailure/ Phase_reversal /ACOV/ACUV"
+2025-09-15 12:37:38.932 [Debug] Message: Phasefailure/ Phase_reversal /ACOV/ACUV
+2025-09-15 12:37:40.941 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/io/d_in/1/value" "1"
+2025-09-15 12:37:40.942 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/io/d_in/1/value" "1"
+2025-09-15 12:37:40.942 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) phaseFailureChanged :  "1"
+2025-09-15 12:37:40.942 [Debug] void Backend::onPhaseFailureChanged(const QByteArray&) Emitting  false
+2025-09-15 12:37:40.942 [Debug] void Backend::onPhaseFailureChanged(const QByteArray&) Closing isPhaseFailureChanged
+2025-09-15 12:37:40.942 [Debug] void Backend::popErrorPopup(QString) "Phasefailure/ Phase_reversal /ACOV/ACUV"
+2025-09-15 12:37:40.942 [Debug] Message: Charger Inoperative
+2025-09-15 12:37:42.951 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/status/availability" "inoperative"
+2025-09-15 12:37:42.951 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/status/availability" "inoperative"
+2025-09-15 12:37:42.951 [Info] void ChargerGunInfo::stopTimeInChargingStateTimer()
+2025-09-15 12:37:42.951 [Debug] In onIsChargerOperativeChanged:  0
+2025-09-15 12:37:42.951 [Debug] bool Backend::checkInoperativeErrorPopup()
+2025-09-15 12:37:42.951 [Debug] Charger Inoperative found in stack → no popup
+2025-09-15 12:37:42.951 [Warning] onErrorOrComponentFailureOccured
+2025-09-15 12:37:42.951 [Debug] void Backend::pushbackErrorPoup(QString) "Charger Inoperative"
+2025-09-15 12:37:42.951 [Debug] void Backend::pushErrorPopup(QString) "Charger Inoperative"
+2025-09-15 12:37:42.951 [Debug] void Backend::pushErrorPopup(QString) This error popup is alreay there:  "Charger Inoperative"
+2025-09-15 12:37:44.959 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/cp_state" "state_b"
+2025-09-15 12:37:44.959 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/cp_state" "state_b"
+2025-09-15 12:37:44.959 [Debug] void ChargerGunInfoViewModel::onCpStateChanged(int, const QByteArray&) 0 "state_b"
+2025-09-15 12:37:44.959 [Info] void ChargerGunInfo::setCurrentCpState(Enums::CpState) "A" false 2
+2025-09-15 12:37:44.959 [Debug] Previous State: 1, Current State: 2
+2025-09-15 12:37:44.960 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:37:44.960 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:37:44.960 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:37:44.960 [Debug] Transitioning to Available
+2025-09-15 12:37:44.960 [Debug] State changed to: Available
+2025-09-15 12:37:44.961 [Debug] In onIsChargerOperativeChanged:  1
+2025-09-15 12:37:44.961 [Debug] bool Backend::checkInoperativeErrorPopup()
+2025-09-15 12:37:44.961 [Debug] Charger Inoperative found in stack → no popup
+2025-09-15 12:37:44.961 [Debug] Closing Error/failure popup if visible
+2025-09-15 12:37:44.961 [Debug] void Backend::closeAllErrorPopups()
+2025-09-15 12:37:44.961 [Debug] PopupScreen visible:  false
+2025-09-15 12:37:44.961 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/2/ev/cp_state" "state_b"
+2025-09-15 12:37:44.961 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/2/ev/cp_state" "state_b"
+2025-09-15 12:37:44.961 [Debug] void ChargerGunInfoViewModel::onCpStateChanged(int, const QByteArray&) 1 "state_b"
+2025-09-15 12:37:44.961 [Info] void ChargerGunInfo::setCurrentCpState(Enums::CpState) "B" false 2
+2025-09-15 12:37:44.961 [Debug] Previous State: 1, Current State: 2
+2025-09-15 12:37:44.961 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:37:44.961 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:37:44.961 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:37:44.962 [Debug] Transitioning to Available
+2025-09-15 12:37:44.962 [Debug] State changed to: Available
+2025-09-15 12:37:44.962 [Debug] In onIsChargerOperativeChanged:  1
+2025-09-15 12:37:44.962 [Debug] Closing Error/failure popup if visible
+2025-09-15 12:37:44.962 [Debug] void Backend::closeAllErrorPopups()
+2025-09-15 12:37:46.969 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/status/charging_authorization_state" "authorized"
+2025-09-15 12:37:46.969 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/status/charging_authorization_state" "authorized"
+2025-09-15 12:37:46.969 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) authorizationTokenChanged GunA:  "authorized"
+2025-09-15 12:37:46.969 [Debug] void ChargerGunInfo::setAuthorizationToken(const QByteArray&) "authorized"
+2025-09-15 12:37:46.969 [Warning] void ChargerGunInfo::setIsAuthorized(bool) true
+2025-09-15 12:37:46.969 [Warning] void ChargerGunInfo::setIsAuthorized(bool) Emitting  true
+2025-09-15 12:37:46.969 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:37:46.969 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:37:46.970 [Debug] Charging Screen visibility changed true
+2025-09-15 12:37:46.970 [Info] void ChargerGunInfo::setTimeInChargingState(int) 0
+2025-09-15 12:37:46.970 [Debug] Settings enabled to false
+2025-09-15 12:37:46.970 [Debug] void ChargerGunInfo::setChargingStateDisplayText(const QString&)  newChargingStateDisplayText:  "Authorized"
+2025-09-15 12:37:46.971 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/2/status/charging_authorization_state" "authorized"
+2025-09-15 12:37:46.971 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/2/status/charging_authorization_state" "authorized"
+2025-09-15 12:37:46.971 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) authorizationTokenChanged GunB:  "authorized"
+2025-09-15 12:37:46.971 [Debug] void ChargerGunInfo::setAuthorizationToken(const QByteArray&) "authorized"
+2025-09-15 12:37:46.971 [Warning] void ChargerGunInfo::setIsAuthorized(bool) true
+2025-09-15 12:37:46.971 [Warning] void ChargerGunInfo::setIsAuthorized(bool) Emitting  true
+2025-09-15 12:37:46.971 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:37:46.971 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:37:46.971 [Debug] Charging Screen visibility changed true
+2025-09-15 12:37:46.971 [Info] void ChargerGunInfo::setTimeInChargingState(int) 0
+2025-09-15 12:37:46.972 [Debug] Settings enabled to false
+2025-09-15 12:37:46.972 [Debug] void ChargerGunInfo::setChargingStateDisplayText(const QString&)  newChargingStateDisplayText:  "Authorized"
+2025-09-15 12:37:46.973 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/status/charging_session_state" "VSECCLIB_SST_ISO_CurrentDemand"
+2025-09-15 12:37:46.973 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/status/charging_session_state" "VSECCLIB_SST_ISO_CurrentDemand"
+2025-09-15 12:37:46.973 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) chargingSessionStateChanged GunA:  "VSECCLIB_SST_ISO_CurrentDemand"
+2025-09-15 12:37:46.973 [Debug] void ChargerGunInfoViewModel::onChargingSessionStateChanged(int, const QByteArray&) 0   "VSECCLIB_SST_ISO_CurrentDemand"
+2025-09-15 12:37:46.973 [Debug] void ChargerGunInfo::setChargingStateDisplayText(const QString&)  newChargingStateDisplayText:  "Charging"
+2025-09-15 12:37:46.973 [Info] void ChargerGunInfo::startTimeInChargingStateTimer()
+2025-09-15 12:37:46.975 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/cp_state" "state_c"
+2025-09-15 12:37:46.975 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/cp_state" "state_c"
+2025-09-15 12:37:46.975 [Debug] void ChargerGunInfoViewModel::onCpStateChanged(int, const QByteArray&) 0 "state_c"
+2025-09-15 12:37:46.975 [Info] void ChargerGunInfo::setCurrentCpState(Enums::CpState) "A" true 3
+2025-09-15 12:37:46.975 [Debug] Previous State: 2, Current State: 3
+2025-09-15 12:37:46.975 [Debug] cp state is c
+2025-09-15 12:37:46.975 [Debug] State changed to: Charging
+2025-09-15 12:37:46.977 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/2/ev/cp_state" "state_c"
+2025-09-15 12:37:46.977 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/2/ev/cp_state" "state_c"
+2025-09-15 12:37:46.977 [Debug] void ChargerGunInfoViewModel::onCpStateChanged(int, const QByteArray&) 1 "state_c"
+2025-09-15 12:37:46.977 [Info] void ChargerGunInfo::setCurrentCpState(Enums::CpState) "B" true 3
+2025-09-15 12:37:46.978 [Debug] Previous State: 2, Current State: 3
+2025-09-15 12:37:46.978 [Debug] cp state is c
+2025-09-15 12:37:46.978 [Debug] State changed to: Charging
+2025-09-15 12:37:46.980 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/io/t_in/1/temperature" "25"
+2025-09-15 12:37:46.980 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/io/t_in/1/temperature" "25"
+2025-09-15 12:37:46.980 [Debug] void ChargerGunInfoViewModel::onGunTemperatureChanged(int, const QByteArray&)  gunIndex:  0  temp:  "25"
+2025-09-15 12:37:46.983 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/requested_voltage" "12.63"
+2025-09-15 12:37:46.983 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/requested_voltage" "12.63"
+2025-09-15 12:37:46.983 [Debug] onRequestedVoltageChanged gun index:  0
+2025-09-15 12:37:46.987 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/requested_current" "12.63"
+2025-09-15 12:37:46.987 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/requested_current" "12.63"
+2025-09-15 12:37:46.988 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/pe/measured_voltage" "245.76"
+2025-09-15 12:37:46.989 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/pe/measured_voltage" "245.76"
+2025-09-15 12:37:46.991 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/pe/measured_current" "56.63"
+2025-09-15 12:37:46.992 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/pe/measured_current" "56.63"
+2025-09-15 12:37:46.994 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/soc" "6"
+2025-09-15 12:37:46.994 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/soc" "6"
+2025-09-15 12:37:46.994 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) soCChanged GunA:  "6"
+2025-09-15 12:37:46.994 [Debug] void ChargerGunInfo::setSocInPercentage(int)  m_socInPercentage:  0
+2025-09-15 12:37:47.925 [Info] void ChargerGunInfo::setTimeInChargingState(int) 1
+2025-09-15 12:37:47.926 [Debug] elapsedTime Time:0:01
+2025-09-15 12:37:48.902 [Info] void ChargerGunInfo::setTimeInChargingState(int) 2
+2025-09-15 12:37:48.903 [Debug] elapsedTime Time:0:02
+2025-09-15 12:37:49.002 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/pe/measured_voltage" "367.76"
+2025-09-15 12:37:49.002 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/pe/measured_voltage" "367.76"
+2025-09-15 12:37:49.008 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/pe/measured_current" "76.63"
+2025-09-15 12:37:49.008 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/pe/measured_current" "76.63"
+2025-09-15 12:37:49.010 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/soc" "25"
+2025-09-15 12:37:49.010 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/soc" "25"
+2025-09-15 12:37:49.010 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) soCChanged GunA:  "25"
+2025-09-15 12:37:49.010 [Debug] void ChargerGunInfo::setSocInPercentage(int)  m_socInPercentage:  6
+2025-09-15 12:37:49.903 [Info] void ChargerGunInfo::setTimeInChargingState(int) 3
+2025-09-15 12:37:49.903 [Debug] elapsedTime Time:0:03
+2025-09-15 12:37:50.903 [Info] void ChargerGunInfo::setTimeInChargingState(int) 4
+2025-09-15 12:37:50.903 [Debug] elapsedTime Time:0:04
+2025-09-15 12:37:51.017 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/pe/measured_voltage" "34.76"
+2025-09-15 12:37:51.017 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/pe/measured_voltage" "34.76"
+2025-09-15 12:37:51.023 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/pe/measured_current" "12.63"
+2025-09-15 12:37:51.023 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/pe/measured_current" "12.63"
+2025-09-15 12:37:51.025 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/soc" "76"
+2025-09-15 12:37:51.025 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/soc" "76"
+2025-09-15 12:37:51.025 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) soCChanged GunA:  "76"
+2025-09-15 12:37:51.025 [Debug] void ChargerGunInfo::setSocInPercentage(int)  m_socInPercentage:  25
+2025-09-15 12:37:51.902 [Info] void ChargerGunInfo::setTimeInChargingState(int) 5
+2025-09-15 12:37:51.903 [Debug] elapsedTime Time:0:05
+2025-09-15 12:37:52.903 [Info] void ChargerGunInfo::setTimeInChargingState(int) 6
+2025-09-15 12:37:52.903 [Debug] elapsedTime Time:0:06
+2025-09-15 12:37:53.033 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/pe/measured_voltage" "44.76"
+2025-09-15 12:37:53.033 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/pe/measured_voltage" "44.76"
+2025-09-15 12:37:53.035 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/pe/measured_current" "22.63"
+2025-09-15 12:37:53.035 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/pe/measured_current" "22.63"
+2025-09-15 12:37:53.037 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/soc" "80"
+2025-09-15 12:37:53.037 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/soc" "80"
+2025-09-15 12:37:53.037 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) soCChanged GunA:  "80"
+2025-09-15 12:37:53.037 [Debug] void ChargerGunInfo::setSocInPercentage(int)  m_socInPercentage:  76
+2025-09-15 12:37:53.902 [Info] void ChargerGunInfo::setTimeInChargingState(int) 7
+2025-09-15 12:37:53.903 [Debug] elapsedTime Time:0:07
+2025-09-15 12:37:54.903 [Info] void ChargerGunInfo::setTimeInChargingState(int) 8
+2025-09-15 12:37:54.904 [Debug] elapsedTime Time:0:08
+2025-09-15 12:37:55.045 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/pe/measured_voltage" "34.76"
+2025-09-15 12:37:55.045 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/pe/measured_voltage" "34.76"
+2025-09-15 12:37:55.047 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/pe/measured_current" "12.63"
+2025-09-15 12:37:55.047 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/pe/measured_current" "12.63"
+2025-09-15 12:37:55.049 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/soc" "76"
+2025-09-15 12:37:55.049 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/soc" "76"
+2025-09-15 12:37:55.049 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) soCChanged GunA:  "76"
+2025-09-15 12:37:55.049 [Debug] void ChargerGunInfo::setSocInPercentage(int)  m_socInPercentage:  80
+2025-09-15 12:37:55.902 [Info] void ChargerGunInfo::setTimeInChargingState(int) 9
+2025-09-15 12:37:55.903 [Debug] elapsedTime Time:0:09
+2025-09-15 12:37:56.903 [Info] void ChargerGunInfo::setTimeInChargingState(int) 10
+2025-09-15 12:37:56.903 [Debug] elapsedTime Time:0:10
+2025-09-15 12:37:57.057 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/pe/measured_voltage" "46.76"
+2025-09-15 12:37:57.057 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/pe/measured_voltage" "46.76"
+2025-09-15 12:37:57.059 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/pe/measured_current" "368.63"
+2025-09-15 12:37:57.059 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/pe/measured_current" "368.63"
+2025-09-15 12:37:57.060 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/2/ev/requested_voltage" "87.54"
+2025-09-15 12:37:57.060 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/2/ev/requested_voltage" "87.54"
+2025-09-15 12:37:57.060 [Debug] onRequestedVoltageChanged gun index:  1
+2025-09-15 12:37:57.062 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/soc" "46"
+2025-09-15 12:37:57.062 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/soc" "46"
+2025-09-15 12:37:57.062 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) soCChanged GunA:  "46"
+2025-09-15 12:37:57.062 [Debug] void ChargerGunInfo::setSocInPercentage(int)  m_socInPercentage:  76
+2025-09-15 12:37:57.064 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/em/transferred_energy" "58"
+2025-09-15 12:37:57.064 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/em/transferred_energy" "58"
+2025-09-15 12:37:57.064 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) transferredEnergyChanged GunA:  "58"
+2025-09-15 12:37:57.064 [Debug] void ChargerGunInfoViewModel::onTransferredEnergyChanged(int, const QByteArray&) 0   58
+2025-09-15 12:37:57.065 [Debug] void ChargerGunInfo::updateCost()
+2025-09-15 12:37:57.067 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ocpp/transaction_id" "567543"
+2025-09-15 12:37:57.067 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ocpp/transaction_id" "567543"
+2025-09-15 12:37:57.067 [Debug] void ChargerGunInfoViewModel::onTransactionIdChanged(int, const QByteArray&)  gunIndex:  0  transactionId:  "567543"
+2025-09-15 12:37:57.067 [Debug] newTransactionId:  567543
+2025-09-15 12:37:57.067 [Debug] TransactionIdChanged :  567543
+2025-09-15 12:37:57.069 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/2/ocpp/transaction_id" "345678"
+2025-09-15 12:37:57.069 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/2/ocpp/transaction_id" "345678"
+2025-09-15 12:37:57.069 [Debug] void ChargerGunInfoViewModel::onTransactionIdChanged(int, const QByteArray&)  gunIndex:  1  transactionId:  "345678"
+2025-09-15 12:37:57.069 [Debug] newTransactionId:  345678
+2025-09-15 12:37:57.069 [Debug] TransactionIdChanged :  345678
+2025-09-15 12:37:57.902 [Info] void ChargerGunInfo::setTimeInChargingState(int) 11
+2025-09-15 12:37:57.903 [Debug] elapsedTime Time:0:11
+2025-09-15 12:37:58.903 [Info] void ChargerGunInfo::setTimeInChargingState(int) 12
+2025-09-15 12:37:58.903 [Debug] elapsedTime Time:0:12
+2025-09-15 12:37:59.903 [Info] void ChargerGunInfo::setTimeInChargingState(int) 13
+2025-09-15 12:37:59.903 [Debug] elapsedTime Time:0:13
+2025-09-15 12:38:00.903 [Info] void ChargerGunInfo::setTimeInChargingState(int) 14
+2025-09-15 12:38:00.903 [Debug] elapsedTime Time:0:14
+2025-09-15 12:38:01.081 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/cp_state" "state_c"
+2025-09-15 12:38:01.081 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/cp_state" "state_c"
+2025-09-15 12:38:01.081 [Debug] void ChargerGunInfoViewModel::onCpStateChanged(int, const QByteArray&) 0 "state_c"
+2025-09-15 12:38:01.081 [Info] void ChargerGunInfo::setCurrentCpState(Enums::CpState) "A" true 3
+2025-09-15 12:38:01.082 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/2/ev/cp_state" "state_c"
+2025-09-15 12:38:01.082 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/2/ev/cp_state" "state_c"
+2025-09-15 12:38:01.082 [Debug] void ChargerGunInfoViewModel::onCpStateChanged(int, const QByteArray&) 1 "state_c"
+2025-09-15 12:38:01.082 [Info] void ChargerGunInfo::setCurrentCpState(Enums::CpState) "B" true 3
+2025-09-15 12:38:01.903 [Info] void ChargerGunInfo::setTimeInChargingState(int) 15
+2025-09-15 12:38:01.903 [Debug] elapsedTime Time:0:15
+2025-09-15 12:38:02.902 [Info] void ChargerGunInfo::setTimeInChargingState(int) 16
+2025-09-15 12:38:02.903 [Debug] elapsedTime Time:0:16
+2025-09-15 12:38:03.090 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/cp_state" "state_b"
+2025-09-15 12:38:03.091 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/cp_state" "state_b"
+2025-09-15 12:38:03.091 [Debug] void ChargerGunInfoViewModel::onCpStateChanged(int, const QByteArray&) 0 "state_b"
+2025-09-15 12:38:03.091 [Info] void ChargerGunInfo::setCurrentCpState(Enums::CpState) "A" true 2
+2025-09-15 12:38:03.092 [Info] void ChargerGunInfo::stopTimeInChargingStateTimer()
+2025-09-15 12:38:03.092 [Debug] Previous State: 3, Current State: 2
+2025-09-15 12:38:03.092 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:38:03.092 [Debug] Charging Screen visibility changed false
+2025-09-15 12:38:03.093 [Info] void ChargerGunInfo::setTimeInChargingState(int) 0
+2025-09-15 12:38:03.093 [Debug] elapsedTime Time:0:00
+2025-09-15 12:38:03.093 [Debug] Settings enabled to true
+2025-09-15 12:38:03.093 [Debug] Transitioning to Finished
+2025-09-15 12:38:03.093 [Debug] State changed to: Finished
+2025-09-15 12:38:03.093 [Debug] In onIsChargerOperativeChanged:  1
+2025-09-15 12:38:03.094 [Debug] Closing Error/failure popup if visible
+2025-09-15 12:38:03.094 [Debug] void Backend::closeAllErrorPopups()
+2025-09-15 12:38:03.096 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/2/ev/cp_state" "state_b"
+2025-09-15 12:38:03.096 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/2/ev/cp_state" "state_b"
+2025-09-15 12:38:03.097 [Debug] void ChargerGunInfoViewModel::onCpStateChanged(int, const QByteArray&) 1 "state_b"
+2025-09-15 12:38:03.097 [Info] void ChargerGunInfo::setCurrentCpState(Enums::CpState) "B" true 2
+2025-09-15 12:38:03.097 [Debug] onChargingDurationChanged:  0 Hours 0 Minutes
+2025-09-15 12:38:03.097 [Info] void ChargerGunInfo::stopTimeInChargingStateTimer()
+2025-09-15 12:38:03.098 [Debug] Previous State: 3, Current State: 2
+2025-09-15 12:38:03.098 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:38:03.098 [Debug] Charging Screen visibility changed false
+2025-09-15 12:38:03.098 [Info] void ChargerGunInfo::setTimeInChargingState(int) 0
+2025-09-15 12:38:03.098 [Debug] Settings enabled to true
+2025-09-15 12:38:03.099 [Debug] Transitioning to Finished
+2025-09-15 12:38:03.099 [Debug] State changed to: Finished
+2025-09-15 12:38:03.099 [Debug] In onIsChargerOperativeChanged:  1
+2025-09-15 12:38:03.099 [Debug] Closing Error/failure popup if visible
+2025-09-15 12:38:03.099 [Debug] void Backend::closeAllErrorPopups()
+2025-09-15 12:38:03.102 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/status/charging_authorization_state" "deauthorized"
+2025-09-15 12:38:03.102 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/status/charging_authorization_state" "deauthorized"
+2025-09-15 12:38:03.102 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) authorizationTokenChanged GunA:  "deauthorized"
+2025-09-15 12:38:03.102 [Debug] void ChargerGunInfo::setAuthorizationToken(const QByteArray&) "deauthorized"
+2025-09-15 12:38:03.102 [Warning] void ChargerGunInfo::setIsAuthorized(bool) false
+2025-09-15 12:38:03.102 [Warning] void ChargerGunInfo::setIsAuthorized(bool) Emitting  false
+2025-09-15 12:38:03.102 [Debug] void ChargerGunInfo::setChargingStateDisplayText(const QString&)  newChargingStateDisplayText:  "Finishing"
+2025-09-15 12:38:03.105 [Debug] void ChargerGunInfo::setIsBlockedUpdatingChargingStateDisplayText(bool) newIsBlockedUpdatingChargingStateDisplayText:  true
+2025-09-15 12:38:03.105 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/2/status/charging_authorization_state" "deauthorized"
+2025-09-15 12:38:03.105 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/2/status/charging_authorization_state" "deauthorized"
+2025-09-15 12:38:03.105 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) authorizationTokenChanged GunB:  "deauthorized"
+2025-09-15 12:38:03.105 [Debug] void ChargerGunInfo::setAuthorizationToken(const QByteArray&) "deauthorized"
+2025-09-15 12:38:03.105 [Warning] void ChargerGunInfo::setIsAuthorized(bool) false
+2025-09-15 12:38:03.105 [Warning] void ChargerGunInfo::setIsAuthorized(bool) Emitting  false
+2025-09-15 12:38:03.105 [Debug] void ChargerGunInfo::setChargingStateDisplayText(const QString&)  newChargingStateDisplayText:  "Finishing"
+2025-09-15 12:38:03.106 [Debug] void ChargerGunInfo::setIsBlockedUpdatingChargingStateDisplayText(bool) newIsBlockedUpdatingChargingStateDisplayText:  true
+2025-09-15 12:38:05.112 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/cp_state" "state_a"
+2025-09-15 12:38:05.112 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/cp_state" "state_a"
+2025-09-15 12:38:05.112 [Debug] void ChargerGunInfoViewModel::onCpStateChanged(int, const QByteArray&) 0 "state_a"
+2025-09-15 12:38:05.112 [Info] void ChargerGunInfo::setCurrentCpState(Enums::CpState) "A" false 1
+2025-09-15 12:38:05.113 [Debug] Previous State: 2, Current State: 1
+2025-09-15 12:38:05.113 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:38:05.113 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:38:05.113 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:38:05.113 [Debug] Transitioning to StandBy
+2025-09-15 12:38:05.113 [Debug] State changed to: StandBy
+2025-09-15 12:38:05.113 [Debug] void ChargerGunInfo::setIsBlockedUpdatingChargingStateDisplayText(bool) newIsBlockedUpdatingChargingStateDisplayText:  false
+2025-09-15 12:38:05.113 [Debug] In onIsChargerOperativeChanged:  1
+2025-09-15 12:38:05.113 [Debug] Closing Error/failure popup if visible
+2025-09-15 12:38:05.113 [Debug] void Backend::closeAllErrorPopups()
+2025-09-15 12:38:05.113 [Debug] void ChargerGunInfo::setToDefaultValues()
+2025-09-15 12:38:05.113 [Debug] void ChargerGunInfo::updateCost()
+2025-09-15 12:38:05.113 [Debug] void ChargerGunInfo::setSocInPercentage(int)  m_socInPercentage:  46
+2025-09-15 12:38:05.113 [Info] void ChargerGunInfo::setTimeInChargingState(int) 0
+2025-09-15 12:38:05.114 [Debug] void ChargerGunInfo::setIsBlockedUpdatingChargingStateDisplayText(bool) newIsBlockedUpdatingChargingStateDisplayText:  false
+2025-09-15 12:38:05.114 [Debug] void ChargerGunInfo::setChargingStateDisplayText(const QString&)  newChargingStateDisplayText:  "pending"
+2025-09-15 12:38:05.114 [Debug] newTransactionId:  0
+2025-09-15 12:38:05.114 [Debug] TransactionIdChanged :  0
+2025-09-15 12:38:05.114 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/2/ev/cp_state" "state_a"
+2025-09-15 12:38:05.114 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/2/ev/cp_state" "state_a"
+2025-09-15 12:38:05.114 [Debug] void ChargerGunInfoViewModel::onCpStateChanged(int, const QByteArray&) 1 "state_a"
+2025-09-15 12:38:05.114 [Info] void ChargerGunInfo::setCurrentCpState(Enums::CpState) "B" false 1
+2025-09-15 12:38:05.114 [Debug] Previous State: 2, Current State: 1
+2025-09-15 12:38:05.114 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:38:05.114 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:38:05.114 [Warning] <Unknown File>: QML StateGroup: Can't apply a state change as part of a state definition.
+2025-09-15 12:38:05.115 [Debug] Transitioning to StandBy
+2025-09-15 12:38:05.115 [Debug] State changed to: StandBy
+2025-09-15 12:38:05.115 [Debug] void ChargerGunInfo::setIsBlockedUpdatingChargingStateDisplayText(bool) newIsBlockedUpdatingChargingStateDisplayText:  false
+2025-09-15 12:38:05.115 [Debug] In onIsChargerOperativeChanged:  1
+2025-09-15 12:38:05.115 [Debug] Closing Error/failure popup if visible
+2025-09-15 12:38:05.115 [Debug] void Backend::closeAllErrorPopups()
+2025-09-15 12:38:05.115 [Debug] void ChargerGunInfo::setToDefaultValues()
+2025-09-15 12:38:05.115 [Debug] void ChargerGunInfo::setSocInPercentage(int)  m_socInPercentage:  0
+2025-09-15 12:38:05.115 [Info] void ChargerGunInfo::setTimeInChargingState(int) 0
+2025-09-15 12:38:05.115 [Debug] void ChargerGunInfo::setIsBlockedUpdatingChargingStateDisplayText(bool) newIsBlockedUpdatingChargingStateDisplayText:  false
+2025-09-15 12:38:05.115 [Debug] void ChargerGunInfo::setChargingStateDisplayText(const QString&)  newChargingStateDisplayText:  "pending"
+2025-09-15 12:38:05.115 [Debug] newTransactionId:  0
+2025-09-15 12:38:05.115 [Debug] TransactionIdChanged :  0
+2025-09-15 12:38:05.116 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/cp_state" "state_a"
+2025-09-15 12:38:05.116 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/cp_state" "state_a"
+2025-09-15 12:38:05.116 [Debug] void ChargerGunInfoViewModel::onCpStateChanged(int, const QByteArray&) 0 "state_a"
+2025-09-15 12:38:05.116 [Info] void ChargerGunInfo::setCurrentCpState(Enums::CpState) "A" false 1
+2025-09-15 12:38:05.116 [Debug] void ChargerGunInfo::setIsBlockedUpdatingChargingStateDisplayText(bool) newIsBlockedUpdatingChargingStateDisplayText:  false
+2025-09-15 12:38:05.116 [Debug] In onIsChargerOperativeChanged:  1
+2025-09-15 12:38:05.116 [Debug] Closing Error/failure popup if visible
+2025-09-15 12:38:05.116 [Debug] void Backend::closeAllErrorPopups()
+2025-09-15 12:38:05.116 [Debug] void ChargerGunInfo::setToDefaultValues()
+2025-09-15 12:38:05.116 [Debug] void ChargerGunInfo::setSocInPercentage(int)  m_socInPercentage:  0
+2025-09-15 12:38:05.116 [Info] void ChargerGunInfo::setTimeInChargingState(int) 0
+2025-09-15 12:38:05.117 [Debug] void ChargerGunInfo::setIsBlockedUpdatingChargingStateDisplayText(bool) newIsBlockedUpdatingChargingStateDisplayText:  false
+2025-09-15 12:38:05.117 [Debug] void ChargerGunInfo::setChargingStateDisplayText(const QString&)  newChargingStateDisplayText:  "pending"
+2025-09-15 12:38:05.118 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/2/ev/cp_state" "state_a"
+2025-09-15 12:38:05.118 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/2/ev/cp_state" "state_a"
+2025-09-15 12:38:05.118 [Debug] void ChargerGunInfoViewModel::onCpStateChanged(int, const QByteArray&) 1 "state_a"
+2025-09-15 12:38:05.118 [Info] void ChargerGunInfo::setCurrentCpState(Enums::CpState) "B" false 1
+2025-09-15 12:38:05.118 [Debug] void ChargerGunInfo::setIsBlockedUpdatingChargingStateDisplayText(bool) newIsBlockedUpdatingChargingStateDisplayText:  false
+2025-09-15 12:38:05.118 [Debug] In onIsChargerOperativeChanged:  1
+2025-09-15 12:38:05.118 [Debug] Closing Error/failure popup if visible
+2025-09-15 12:38:05.118 [Debug] void Backend::closeAllErrorPopups()
+2025-09-15 12:38:05.118 [Debug] void ChargerGunInfo::setToDefaultValues()
+2025-09-15 12:38:05.118 [Debug] void ChargerGunInfo::setSocInPercentage(int)  m_socInPercentage:  0
+2025-09-15 12:38:05.118 [Info] void ChargerGunInfo::setTimeInChargingState(int) 0
+2025-09-15 12:38:05.118 [Debug] void ChargerGunInfo::setIsBlockedUpdatingChargingStateDisplayText(bool) newIsBlockedUpdatingChargingStateDisplayText:  false
+2025-09-15 12:38:05.118 [Debug] void ChargerGunInfo::setChargingStateDisplayText(const QString&)  newChargingStateDisplayText:  "pending"
+2025-09-15 12:38:07.126 [Debug] void MqttClient::onMqttMessageReceived(const QByteArray&, const QMqttTopicName&) Received message:  "vsecc/connector/1/ev/cp_state" "state_a"
+2025-09-15 12:38:07.126 [Debug] void DeviceCommunicator::onMessageReceived(QString, const QByteArray&) Received message:  "vsecc/connector/1/ev/cp_state" "state_a"
+2025-09-15 12:38:07.126 [Debug] void ChargerGunInfoViewModel::onCpStateChanged(int, const QByteArray&) 0 "state_a"
+2025-09-15 12:38:07.127 [Info] void ChargerGunInfo::setCurrentCpState(Enums::CpState) "A" false 1
+2025-09-15 12:38:07.127 [Debug] void ChargerGunInfo::setIsBlockedUpdatingChargingStateDisplayText(bool) newIsBlockedUpdatingChargingStateDisplayText:  false
+2025-09-15 12:38:07.127 [Debug] In onIsChargerOperativeChanged:  1
+2025-09-15 12:38:07.127 [Debug] Closing Error/failure popup if visible
+2025-09-15 12:38:07.127 [Debug] void Backend::closeAllErrorPopups()
+2025-09-15 12:38:07.127 [Debug] void ChargerGunInfo::setToDefaultValues()
+2025-09-15 12:38:07.128 [Debug] void ChargerGunInfo::setSocInPercentage(int)  m_socInPercentage:  0
+2025-09-15 12:38:07.128 [Info] void ChargerGunInfo::setTimeInChargingState(int) 0
+2025-09-15 12:38:07.128 [Debug] void ChargerGunInfo::setIsBlockedUpdatingChargingStateDisplayText(bool) newIsBlockedUpdatingChargingStateDisplayText:  false
+2025-09-15 12:38:07.128 [Debug] void ChargerGunInfo::setChargingStateDisplayText(const QString&)  newChargingStateDisplayText:  "pending"

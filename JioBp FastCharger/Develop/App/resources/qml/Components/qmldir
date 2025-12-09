@@ -1,0 +1,22 @@
+module Components
+CustomProgressBar 1.0 CustomProgressBar.qml
+GaugeProgressBar 1.0 GaugeProgressBar.qml
+GaugeValue 1.0 GaugeValue.qml
+Gun 1.0 Gun.qml
+GunName 1.0 GunName.qml
+Header 1.0 Header.qml
+TouchButton 1.0 TouchButton.qml
+ChargingData 1.0 ChargingData.qml
+ScreenName 1.0 ScreenName.qml
+ChargingStatus 1.0 ChargingStatus.qml
+InputField 1.0 InputField.qml
+HorizontalDivider 1.0 HorizontalDivider.qml
+CustomKeyboard 1.0 CustomKeyboard.qml
+ModuleInput 1.0 ModuleInput.qml
+WattSwitchButtons 1.0 WattSwitchButtons.qml
+NumberKeyboard 1.0 NumberKeyboard.qml
+ManualPowerInput 1.0 ManualPowerInput.qml
+InputPassword 1.0 InputPassword.qml
+PopupScreen 1.0 PopupScreen.qml
+ErrorMessage 1.0 ErrorMessage.qml
+Summary 1.0 Summary.qml
